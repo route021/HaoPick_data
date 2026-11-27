@@ -6109,7 +6109,9 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-387238/grand-central-hotel-shanghai/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "central_hotel_shanghai",
@@ -6144,11 +6146,13 @@
     "dianping_price": "",
     "dianping_category": "",
     "dianping_url": "",
-    "name_en": "Central Hotel Shanghai"
+    "name_en": "Central Hotel Shanghai",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-387239/central-hotel-shanghai/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "holiday_inn_shanghai_nanjing_road",
-    "name_ko": "홀리데이 인 상하이 난징 로드",
+    "name_ko": "홀리데이 인 상하이 난징 로드 바이 IHG",
     "name_zh": "上海南京路步行街假日酒店",
     "category": "숙소",
     "subcategory": "난징동루·와이탄 호텔",
@@ -6169,7 +6173,7 @@
     "is_specific_branch": true,
     "map_action_type": "navigate",
     "search_keyword_zh": "上海南京路步行街假日酒店,Holiday Inn Shanghai Nanjing Road,九江路595号",
-    "search_keyword_ko": "홀리데이 인 상하이 난징 로드,홀리데이인 난징동루,난징동루 호텔",
+    "search_keyword_ko": "홀리데이 인 상하이 난징 로드,홀리데이인 난징동루,난징동루 호텔,홀리데이 인 상하이 난징 로드 바이 IHG",
     "review_summary_ko": "난징동루 보행가와 가까워 쇼핑, 야경, 식사 동선이 편한 호텔이에요. 첫 상하이 여행이나 가족 여행 숙소 후보로 보기 좋아요.",
     "visit_tip_ko": "난징동루와 와이탄을 도보 중심으로 둘러볼 일정이면 위치 장점이 커요.",
     "source_updated_at": "2026-05-27",
@@ -6178,7 +6182,9 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-72812393/holiday-inn-shanghai-nanjing-road-by-ihg/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "radisson_blu_new_world_shanghai",
@@ -6213,11 +6219,13 @@
     "dianping_price": "",
     "dianping_category": "",
     "dianping_url": "",
-    "name_en": "Radisson Blu Hotel Shanghai New World"
+    "name_en": "Radisson Blu Hotel Shanghai New World",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-346391/radisson-blu-hotel-shanghai-new-world/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "atour_nanjing_east_road_bund",
-    "name_ko": "아투어 호텔 난징동루 온 더 번드",
+    "name_ko": "아투어 호텔 난징 이스트 로드, 상하이 온 더 번드",
     "name_zh": "上海外滩南京东路亚朵酒店",
     "category": "숙소",
     "subcategory": "난징동루·와이탄 호텔",
@@ -6238,7 +6246,7 @@
     "is_specific_branch": true,
     "map_action_type": "navigate",
     "search_keyword_zh": "上海外滩南京东路亚朵酒店,Atour Hotel Nanjing East Road Shanghai on the Bund,福州路105-1号",
-    "search_keyword_ko": "아투어 호텔 난징동루 온 더 번드,아투어 호텔 난징동루,상하이 아투어 호텔,난징동루 가성비 호텔",
+    "search_keyword_ko": "아투어 호텔 난징동루 온 더 번드,아투어 호텔 난징동루,상하이 아투어 호텔,난징동루 가성비 호텔,아투어 호텔 난징 이스트 로드, 상하이 온 더 번드",
     "review_summary_ko": "난징동루와 와이탄 동선을 함께 잡기 좋은 실속형 호텔이에요. 호텔에서 오래 머무르기보다 위치를 중시하는 여행자에게 잘 맞아요.",
     "visit_tip_ko": "와이탄 야경을 자주 볼 일정이면 숙소 후보로 체크해볼 만해요.",
     "source_updated_at": "2026-05-27",
@@ -6247,11 +6255,13 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-444194/atour-hotel-nanjing-east-road-shanghai-on-the-bund/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "ji_hotel_bund_nanjing_east",
-    "name_ko": "지 호텔 더 번드 난징동루",
+    "name_ko": "플로랄 호텔",
     "name_zh": "全季上海外滩南京东路步行街酒店",
     "category": "숙소",
     "subcategory": "난징동루·와이탄 호텔",
@@ -6272,7 +6282,7 @@
     "is_specific_branch": true,
     "map_action_type": "navigate",
     "search_keyword_zh": "全季上海外滩南京东路步行街酒店,JI Hotel Shanghai The Bund East Nanjing Road,南京东路720号",
-    "search_keyword_ko": "지 호텔 더 번드 난징동루,지호텔 난징동루,난징동루 가성비 호텔",
+    "search_keyword_ko": "플로랄 호텔 난징동루 보행가점,플로랄 호텔,지 호텔 더 번드 난징동루,지호텔 난징동루",
     "review_summary_ko": "난징동루 근처에서 위치와 가격을 함께 보는 여행자에게 맞는 실속형 체인 호텔이에요.",
     "visit_tip_ko": "중국 체인 호텔이라 예약 전 객실 사진과 최근 후기를 한 번 더 확인하는 걸 추천해요.",
     "source_updated_at": "2026-05-27",
@@ -6281,7 +6291,9 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-5209137/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "fairmont_peace_hotel",
@@ -6315,7 +6327,9 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-375539/fairmont-peace-hotel-on-the-bund/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "zhuguangyu_hotpot",
@@ -7878,7 +7892,7 @@
   },
   {
     "id": "fish_inn_shanghai_east_nanjing_road",
-    "name_ko": "피시 인 상하이 이스트 난징 로드",
+    "name_ko": "피시 인 이스트 난징 로드",
     "name_en": "Fish Inn Shanghai East Nanjing Road",
     "name_zh": "子鱼居酒店 上海南京东路店",
     "category": "숙소",
@@ -7898,7 +7912,7 @@
     "brand_is_chain": true,
     "is_specific_branch": true,
     "map_action_type": "navigate",
-    "search_keyword_ko": "피시 인 상하이 이스트 난징 로드,Fish Inn Shanghai East Nanjing Road,피시인,난징동루,와이탄",
+    "search_keyword_ko": "피시 인 상하이 이스트 난징 로드,Fish Inn Shanghai East Nanjing Road,피시인,난징동루,와이탄,피시 인 이스트 난징 로드",
     "search_keyword_zh": "子鱼居酒店 上海南京东路店,Fish Inn Shanghai East Nanjing Road",
     "review_summary_ko": "난징동루와 와이탄 사이에서 이동하기 좋은 실속형 호텔",
     "visit_tip_ko": "예약 전 숙소 정책과 여권 체크인 가능 여부를 호텔에 다시 확인하세요.",
@@ -7907,11 +7921,13 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-1220857/fish-inn-shanghai-east-nanjing-road/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "holiday_inn_express_shanghai_jingan_temple",
-    "name_ko": "홀리데이 인 익스프레스 상하이 징안 템플",
+    "name_ko": "홀리데이 인 익스프레스 상하이 징안 사원 바이 IHG",
     "name_en": "Holiday Inn Express Shanghai Jing'an Temple",
     "name_zh": "上海静安寺智选假日酒店",
     "category": "숙소",
@@ -7931,7 +7947,7 @@
     "brand_is_chain": true,
     "is_specific_branch": true,
     "map_action_type": "search_nearby",
-    "search_keyword_ko": "홀리데이 인 익스프레스 상하이 징안 템플,Holiday Inn Express Shanghai Jing'an Temple,홀리데이인익스프레스,징안사,징안스",
+    "search_keyword_ko": "홀리데이 인 익스프레스 상하이 징안 템플,Holiday Inn Express Shanghai Jing'an Temple,홀리데이인익스프레스,징안사,징안스,홀리데이 인 익스프레스 상하이 징안 사원 바이 IHG",
     "search_keyword_zh": "上海静安寺智选假日酒店,Holiday Inn Express Shanghai Jing'an Temple,上海市静安区延安中路839号",
     "review_summary_ko": "징안 중심 일정을 시작하기 좋은 실속형 호텔",
     "visit_tip_ko": "예약 전 숙소 정책과 여권 체크인 가능 여부를 호텔에 다시 확인하세요.",
@@ -7941,7 +7957,9 @@
     "dianping_price": "",
     "dianping_category": "",
     "dianping_url": "",
-    "address": "上海市静安区延安中路839号"
+    "address": "上海市静安区延安中路839号",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-122098297/shang-hai-jing-an-si-zhi-xuan-jia-ri-jiu-dian/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "swissotel_grand_shanghai",
@@ -7975,7 +7993,9 @@
     "dianping_price": "",
     "dianping_category": "",
     "dianping_url": "",
-    "address": "上海市静安区愚园路1号"
+    "address": "上海市静安区愚园路1号",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-374447/swissotel-grand-shanghai/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "langham_shanghai_xintiandi",
@@ -8009,7 +8029,9 @@
     "dianping_price": "",
     "dianping_category": "",
     "dianping_url": "",
-    "address": "上海市黄浦区马当路99号"
+    "address": "上海市黄浦区马当路99号",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-374483/the-langham-shanghai-xintiandi/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "novotel_shanghai_clover",
@@ -8043,7 +8065,9 @@
     "dianping_price": "",
     "dianping_category": "",
     "dianping_url": "",
-    "address": "上海市浦东新区秀浦路3188弄1号"
+    "address": "上海市浦东新区秀浦路3188弄1号",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-5256400/novotel-shanghai-clover/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "courtyard_shanghai_international_tourism_resorts",
@@ -8076,11 +8100,13 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-5485352/courtyard-by-marriott/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "toy_story_hotel_shanghai_disney",
-    "name_ko": "토이 스토리 호텔 상하이 디즈니 리조트",
+    "name_ko": "토이스토리 호텔",
     "name_en": "Toy Story Hotel Shanghai Disney Resort",
     "name_zh": "玩具总动员酒店",
     "category": "숙소",
@@ -8100,7 +8126,7 @@
     "brand_is_chain": true,
     "is_specific_branch": true,
     "map_action_type": "navigate",
-    "search_keyword_ko": "토이 스토리 호텔 상하이 디즈니 리조트,Toy Story Hotel Shanghai Disney Resort,토이스토리,상하이디즈니,디즈니호텔",
+    "search_keyword_ko": "토이 스토리 호텔 상하이 디즈니 리조트,Toy Story Hotel Shanghai Disney Resort,토이스토리,상하이디즈니,디즈니호텔,토이스토리 호텔",
     "search_keyword_zh": "玩具总动员酒店,Toy Story Hotel Shanghai Disney Resort,上海市浦东新区申迪西路360号",
     "review_summary_ko": "디즈니 리조트 분위기를 즐기기 좋은 공식 호텔",
     "visit_tip_ko": "예약 전 숙소 정책과 여권 체크인 가능 여부를 호텔에 다시 확인하세요.",
@@ -8110,7 +8136,9 @@
     "dianping_price": "",
     "dianping_category": "",
     "dianping_url": "",
-    "address": "上海市浦东新区申迪西路360号"
+    "address": "上海市浦东新区申迪西路360号",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-4687213/toy-story-hotel/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "hyatt_place_shanghai_hongqiao_cbd",
@@ -8143,7 +8171,9 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-13329054/hyatt-place-shanghai-hongqiao-cbd/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "cordis_shanghai_hongqiao",
@@ -8177,11 +8207,13 @@
     "dianping_price": "",
     "dianping_category": "",
     "dianping_url": "",
-    "address": "上海市闵行区申虹路333号"
+    "address": "上海市闵行区申虹路333号",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-7344835/cordis-shanghai-hongqiao/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "boyue_hotel_shanghai_hongqiao_airport",
-    "name_ko": "보위에 호텔 상하이 훙차오 공항",
+    "name_ko": "상하이 홍차오 에어포트 보위에 호텔 - 에어차이나",
     "name_en": "Boyue Hotel Shanghai (Air China Hongqiao Airport)",
     "name_zh": "上海中航虹桥机场泊悦酒店",
     "category": "숙소",
@@ -8201,7 +8233,7 @@
     "brand_is_chain": true,
     "is_specific_branch": true,
     "map_action_type": "navigate",
-    "search_keyword_ko": "보위에 호텔 상하이 훙차오 공항,Boyue Hotel Shanghai (Air China Hongqiao Airport),보위에,홍차오공항,공항호텔",
+    "search_keyword_ko": "보위에 호텔 상하이 훙차오 공항,Boyue Hotel Shanghai (Air China Hongqiao Airport),보위에,홍차오공항,공항호텔 보위에 호텔 상하이 홍차오 공항,상하이 홍차오 에어포트 보위에 호텔 - 에어차이나,상하이 훙차오 에어포트 보위에 호텔 - 에어차이나",
     "search_keyword_zh": "上海中航虹桥机场泊悦酒店,Boyue Hotel Shanghai (Air China Hongqiao Airport)",
     "review_summary_ko": "홍차오 공항 이용 전후 이동 부담을 줄이기 좋은 호텔",
     "visit_tip_ko": "예약 전 숙소 정책과 여권 체크인 가능 여부를 호텔에 다시 확인하세요.",
@@ -8210,11 +8242,13 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-437612/boyue-hotel-shanghai-air-china-hongqiao-airport/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "jinglai_hotel_east_nanjing_road",
-    "name_ko": "징라이 호텔 난징동루점",
+    "name_ko": "징라이 호텔 (상하이 번드 동난징 로드 보행자 거리)",
     "name_en": "Jinglai Hotel (The Bund East Nanjing Road)",
     "name_zh": "景莱酒店·轻奢(上海外滩南京东路步行街店)",
     "subcategory": "난징동루·인민광장 호텔",
@@ -8235,7 +8269,7 @@
     "brand_is_chain": false,
     "is_specific_branch": true,
     "map_action_type": "navigate",
-    "search_keyword_ko": "징라이 호텔 난징동루점,Jinglai Hotel (The Bund East Nanjing Road)",
+    "search_keyword_ko": "징라이 호텔 난징동루점,Jinglai Hotel (The Bund East Nanjing Road) 징라이 호텔 난징동루점 징라이 호텔 (상하이 번드 동난징 로드 보행자 거리)",
     "search_keyword_zh": "景莱酒店·轻奢(上海外滩南京东路步行街店),Jinglai Hotel (The Bund East Nanjing Road),上海市黄浦区南京东路740号",
     "review_summary_ko": "난징동루와 인민광장 접근성이 좋은 실속형 호텔",
     "visit_tip_ko": "예약 전 최근 후기와 외국인 여권 체크인 가능 여부를 다시 확인하세요.",
@@ -8244,11 +8278,13 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-75462467/jinglai-hotel-light-luxury/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "jinglai_bushe_west_nanjing_road",
-    "name_ko": "징라이 부셔 호텔 난징시루점",
+    "name_ko": "징라이 호텔 부쉐",
     "name_en": "Jinglai BuShe Hotel - Jing'an Temple West Nanjing Road",
     "name_zh": "上海南京西路兴业太古汇景莱·不舍酒店",
     "subcategory": "징안·신천지 호텔",
@@ -8269,7 +8305,7 @@
     "brand_is_chain": false,
     "is_specific_branch": true,
     "map_action_type": "navigate",
-    "search_keyword_ko": "징라이 부셔 호텔 난징시루점,Jinglai BuShe Hotel - Jing'an Temple West Nanjing Road",
+    "search_keyword_ko": "징라이 부셔 호텔 난징시루점,Jinglai BuShe Hotel - Jing'an Temple West Nanjing Road 징라이 부셔 호텔 난징시루점 징라이 호텔 부쉐",
     "search_keyword_zh": "上海南京西路兴业太古汇景莱·不舍酒店,Jinglai BuShe Hotel - Jing'an Temple West Nanjing Road,上海市静安区南京西路931号",
     "review_summary_ko": "난징시루역과 타이쿠후이 접근성이 좋은 실속형 호텔",
     "visit_tip_ko": "예약 전 최근 후기와 외국인 여권 체크인 가능 여부를 다시 확인하세요.",
@@ -8278,7 +8314,9 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-428367/shanghai-west-nanjing-road-hkri-taikoo-hui-jinglaibushu-hotel/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "jinglai_hotel_south_bund_xintiandi",
@@ -8337,7 +8375,7 @@
     "brand_is_chain": false,
     "is_specific_branch": true,
     "map_action_type": "navigate",
-    "search_keyword_ko": "소피텔 상하이 홍차오,Sofitel Shanghai Hongqiao",
+    "search_keyword_ko": "소피텔 상하이 홍차오,Sofitel Shanghai Hongqiao 소피텔 상하이 홍차오 소피텔 상하이 훙차오",
     "search_keyword_zh": "上海虹桥新华联索菲特大酒店,Sofitel Shanghai Hongqiao,上海市闵行区泰虹路666号",
     "review_summary_ko": "넓은 객실과 홍차오 교통 허브 접근성을 갖춘 고급 호텔",
     "visit_tip_ko": "예약 전 최근 후기와 외국인 여권 체크인 가능 여부를 다시 확인하세요.",
@@ -8346,7 +8384,9 @@
     "dianping_review_count": "",
     "dianping_price": "",
     "dianping_category": "",
-    "dianping_url": ""
+    "dianping_url": "",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-6035903/sofitel-shanghai-hongqiao/review.html?Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D20419114",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "laoxiangji",
@@ -9005,7 +9045,7 @@
   },
   {
     "id": "ruijin_hotel",
-    "name_ko": "루이진빈관",
+    "name_ko": "인터컨티넨탈 상하이 루이진 바이 IHG",
     "name_zh": "瑞金宾馆",
     "category": "숙소",
     "subcategory": "역사 호텔",
@@ -9026,7 +9066,7 @@
     "is_specific_branch": true,
     "map_action_type": "search_nearby",
     "search_keyword_zh": "瑞金宾馆 瑞金二路118号",
-    "search_keyword_ko": "루이진빈관,상하이 루이진 호텔",
+    "search_keyword_ko": "루이진빈관,상하이 루이진 호텔,인터컨티넨탈 상하이 루이진 바이 IHG",
     "dianping_rating": "",
     "dianping_review_count": "",
     "dianping_price": "",
@@ -9034,7 +9074,9 @@
     "local_review_summary_ko": "상하이 옛 정원 호텔 분위기를 느끼기 좋은 곳으로, 산책 코스의 마무리 지점으로도 좋아요.",
     "visit_tip_ko": "투숙객 전용 공간이 있을 수 있으니 외부 방문 가능 구역은 현장에서 확인하는 게 좋아요.",
     "dianping_url": "",
-    "source_updated_at": "2026-05-28"
+    "source_updated_at": "2026-05-28",
+    "trip_booking_url": "https://kr.trip.com/hotels/shanghai-hotel-detail-435622/intercontinental-hotels-shanghai-ruijin-by-ihg/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+    "trip_booking_type": "hotel"
   },
   {
     "id": "laochangfang_1933",
