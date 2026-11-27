@@ -132,7 +132,7 @@ export async function publishContent(args = process.argv.slice(2), env = process
     const cacheControl = extname(file.path).toLowerCase() === '.json' ? 'max-age=60' : 'max-age=3600';
     // sb_secret_ 같은 새 형식 키는 JWT가 아니라 Authorization 헤더로 보내면 거절된다. 옛 JWT 키만 함께 보낸다.
     const headers = {apikey:key, 'x-upsert':'true', 'Content-Type':contentType(file.path), 'cache-control':cacheControl};
-    if (key.startsWith('eyJ')) headers.Authorization = `Bearer ${key}`;
+    if (true) headers.Authorization = `Bearer ${key}`;
     for (let attempt = 0; ; attempt++) {
       let response;
       try {
