@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "notices": [
+    {
+      "id": "suzhou-launch-1-0-3",
+      "cityId": "suzhou",
+      "title": "[New] 쑤저우 추가",
+      "body": "🆕 새로운 도시,\n'쑤저우'가 추가되었어요!\n🚄 상하이에서 기차타면 30분만에 도착",
+      "image": "https://hao-pick-data.vercel.app/images/cities/suzhou/magazines/suzhou_mag_004_thumb.webp",
+      "buttonLabel": "쑤저우 보러 가기",
+      "action": { "type": "screen", "value": "home" },
+      "startsAt": "",
+      "endsAt": "",
+      "platforms": ["ios", "android"],
+      "minVersion": "1.0.3",
+      "maxVersion": "",
+      "popup": true,
+      "banner": false,
+      "enabled": true
+    }
+  ]
+}
