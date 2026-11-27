@@ -130,14 +130,11 @@ export async function publishContent(args = process.argv.slice(2), env = process
   const hide = text => redactSecrets(text).replaceAll(key, '[REDACTED]');
   async function upload(file) {
     const cacheControl = extname(file.path).toLowerCase() === '.json' ? 'max-age=60' : 'max-age=3600';
-    // sb_secret_ 같은 새 형식 키는 JWT가 아니라 Authorization 헤더로 보내면 거절된다. 옛 JWT 키만 함께 보낸다.
-    const headers = {apikey:key, 'x-upsert':'true', 'Content-Type':contentType(file.path), 'cache-control':cacheControl};
-    if (true) headers.Authorization = `Bearer ${key}`;
     for (let attempt = 0; ; attempt++) {
       let response;
       try {
         response = await fetch(`${base}/storage/v1/object/content/${file.path.split('/').map(encodeURIComponent).join('/')}`, {
-          method:'POST', headers,
+          method:'POST', headers:{Authorization:`Bearer ${key}`, apikey:key, 'x-upsert':'true', 'Content-Type':contentType(file.path), 'cache-control':cacheControl},
           body:file.data, signal:AbortSignal.timeout(60_000), redirect:'error',
         });
       } catch {
@@ -150,7 +147,7 @@ export async function publishContent(args = process.argv.slice(2), env = process
       let body = '';
       try { body = (await response.text()).slice(0, 500); } catch { /* ignore */ }
       if (response.status === 404 && /bucket not found|NoSuchBucket/i.test(body)) throw Error(BUCKET_HELP);
-      throw Error(`업로드 실패: ${hide(file.path)} (HTTP ${response.status}) [진단] ${hide(body).replace(/\s+/g,' ').slice(0,300)}`);
+      throw Error(`업로드 실패: ${hide(file.path)} (HTTP ${response.status})`);
     }
   }
   // 올리는 도중 멈춰도 다음 실행이 바뀐 파일을 다시 올리도록, 시작 전에 이번에 바뀔 파일을 manifest에서 빼 둔다.
