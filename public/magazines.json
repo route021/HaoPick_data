@@ -948,5 +948,71 @@
         "image_url": "/images/magazines/mag_014_thumb.webp"
       }
     ]
+  },
+  {
+    "id": "mag_015",
+    "city_id": "shanghai",
+    "title": "상하이 크리스마스 마켓 산책",
+    "subtitle": "록 와이탄 위안 독일 크리스마스 마켓에서 뱅쇼와 소시지를",
+    "body": "목조 부스 사이에서 뱅쇼와 독일 소시지를 즐기고 와이탄 야경까지 걸어요!",
+    "tags": "크리스마스,마켓,독일마켓,와이탄,야경",
+    "place_ids": [
+      "shanghai_rockbund"
+    ],
+    "thumbnail_url": "/images/magazines/mag_015_thumb.webp",
+    "thumbnail_webp": "/images/magazines/mag_015_card.webp",
+    "cover_image_url": "/images/magazines/mag_015_thumb.webp",
+    "estimated_time": "2~3시간 · 간식 포함",
+    "recommended_time": "수~일 오후~저녁 · 월·화 휴무, 저녁 시간대는 매진 주의",
+    "difficulty": "보통",
+    "sort_order": 15,
+    "status": "active",
+    "expires_at": "2026-12-27T23:59:59+08:00",
+    "tips": [
+      "모든 시간은 상하이 현지시간이며, 12월 28일~2027년 1월 초에는 이 마켓 코스를 이용하지 마세요.",
+      "함께 가볼 만한 마켓: 신톈디 영국식 마켓의 개최일·운영시간·입장 방법은 방문 전 공식 공지에서 확인하세요.",
+      "함께 가볼 만한 마켓: 상성신소 빈티지 마켓의 개최일·운영시간·입장 방법은 방문 전 공식 공지에서 확인하세요.",
+      "함께 가볼 만한 마켓: 타보 마켓의 개최일·운영시간·입장 방법은 방문 전 공식 공지에서 확인하세요.",
+      "디즈니 Winter Frostival은 공식 발표 기준 2026년 11월 19일~2027년 2월 20일로, 별도 일정으로 계획하세요."
+    ],
+    "route_sections": [
+      {
+        "time_label": "오후 · 독일 마켓",
+        "icon": "shopping",
+        "title": "록 와이탄 위안 독일 크리스마스 마켓",
+        "description": "록 와이탄 위안에서 소시지와 뱅쇼를 즐겨요. 유료 시간대 지정 티켓은 SmTk 위챗 미니프로그램·SmartShanghai 앱에서 구매하세요.",
+        "place_ids": [
+          "shanghai_rockbund"
+        ],
+        "image_url": "/images/places/shanghai_rockbund_01.webp",
+        "summary": "목조 부스 45개 이상, 독일 소시지·라클렛·뱅쇼·핫초콜릿",
+        "info": [
+          {
+            "icon": "calendar",
+            "text": "11/25 ~ 12/27 (월·화 휴무)"
+          },
+          {
+            "icon": "clock",
+            "text": "수~금 15~22시 · 토·일 12~22시"
+          },
+          {
+            "icon": "ticket",
+            "text": "유료 · 시간대 지정 티켓"
+          }
+        ],
+        "actions": [
+          {
+            "type": "web",
+            "label": "SmartShanghai에서 예매",
+            "url": "https://www.smartshanghai.com/event/christkindlmarkt-on-the-bund-2026"
+          }
+        ],
+        "notes": [
+          "지각 시 입장이 거절될 수 있어요.",
+          "현장표는 매진 시 없을 수 있어요.",
+          "한국 여권 결제·예약 가능 여부는 방문 전 확인하세요."
+        ]
+      }
+    ]
   }
 ]
