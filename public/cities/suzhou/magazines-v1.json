@@ -1,0 +1,440 @@
+[
+  {
+    "id": "suzhou_mag_001",
+    "city_id": "suzhou",
+    "title": "#한국인 국룰 쑤저우 1일",
+    "subtitle": "정원·박물관·운하를 하루에",
+    "body": "정원과 박물관, 운하 야경을 하루에 즐겨요. 빠듯하면 정원 한 곳은 쉬어 가고, 상하이로 돌아갈 열차 시간도 챙겨요.",
+    "tags": "정원,박물관,면,운하,야경",
+    "place_ids": "suzhou_zhuozheng,suzhou_museum,suzhou_shizilin,suzhou_tongdexing,suzhou_huamao,suzhou_pingjiang,suzhou_guanqian,suzhou_shantang",
+    "thumbnail_url": "./images/magazines/suzhou_mag_001_thumb.webp",
+    "thumbnail_webp": "./images/magazines/suzhou_mag_001_card.webp",
+    "cover_image_url": "./images/magazines/suzhou_mag_001_thumb.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 1,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "garden",
+        "title": "졸정원 → 쑤저우 박물관 → 사자림",
+        "description": "박물관 본관은 미리 예약해요. 월요일 휴관(법정 공휴일 예외)이거나 예약을 못 했다면 정원을 여유롭게 둘러봐요.",
+        "place_ids": [
+          "suzhou_zhuozheng",
+          "suzhou_museum",
+          "suzhou_shizilin"
+        ],
+        "image_url": "./images/routes/suzhou_mag_001_morning.webp"
+      },
+      {
+        "time_label": "점심",
+        "icon": "noodle",
+        "title": "평강로 역사 거리 면 · 디저트",
+        "description": "퉁더싱 핑장루점에서 면 한 그릇, 화마오에서 디저트까지 즐겨요. 영업 여부와 메뉴는 당일 확인해요.",
+        "place_ids": [
+          "suzhou_tongdexing",
+          "suzhou_huamao"
+        ],
+        "image_url": "./images/routes/suzhou_mag_001_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "walk",
+        "title": "평강로 역사 거리 산책 → 관전가",
+        "description": "운하 옆 평강로 역사 거리를 천천히 걸어요. 관전가에선 쇼핑과 간식도 즐겨봐요.",
+        "place_ids": [
+          "suzhou_pingjiang",
+          "suzhou_guanqian"
+        ],
+        "image_url": "./images/routes/suzhou_mag_001_afternoon.webp"
+      },
+      {
+        "time_label": "저녁",
+        "icon": "night",
+        "title": "산탕제 야경 · 뱃놀이",
+        "description": "산탕제 운하 야경으로 하루를 마무리해요. 뱃놀이 운항·요금·마지막 출항은 당일 확인하고, 쉬는 날엔 산책해요.",
+        "place_ids": [
+          "suzhou_shantang"
+        ],
+        "image_url": "./images/routes/suzhou_mag_001_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "suzhou_mag_002",
+    "city_id": "suzhou",
+    "title": "#현지인 핫플 쑤저우",
+    "subtitle": "구시가지 카페에서 금계호 야경까지",
+    "body": "창랑정과 십전가 카페에서 시작해 시장 구경, 금계호 야경까지 즐겨요. 구시가지에서 호수로 갈 땐 이동 시간을 넉넉히 잡아요.",
+    "tags": "카페,시장,쇼핑,호수,야경",
+    "place_ids": "suzhou_canglang,suzhou_shiquan,suzhou_starbucks,suzhou_shuangta,suzhou_daniang,suzhou_suzhou_center,suzhou_oriental_gate,suzhou_ligong,suzhou_jinji,suzhou_jinji_fountain",
+    "thumbnail_url": "./images/magazines/suzhou_mag_002_thumb.webp",
+    "thumbnail_webp": "./images/magazines/suzhou_mag_002_card.webp",
+    "cover_image_url": "./images/magazines/suzhou_mag_002_thumb.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 2,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "coffee",
+        "title": "창랑정 → 십전가 카페",
+        "description": "창랑정을 천천히 둘러본 뒤 십전가 스타벅스에서 쉬어 가요. 커피 한 잔으로 다음 코스 갈 힘을 채워봐요.",
+        "place_ids": [
+          "suzhou_canglang",
+          "suzhou_shiquan",
+          "suzhou_starbucks"
+        ],
+        "image_url": "./images/routes/suzhou_mag_002_morning.webp"
+      },
+      {
+        "time_label": "점심",
+        "icon": "food",
+        "title": "솽탑시장",
+        "description": "솽탑시장에서 점심을 고르고 다냥냥 디저트도 구경해요. 가게마다 영업시간과 메뉴가 다르니 현장에서 확인해요.",
+        "place_ids": [
+          "suzhou_shuangta",
+          "suzhou_daniang"
+        ],
+        "image_url": "./images/routes/suzhou_mag_002_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "shopping",
+        "title": "쑤저우센터 · 리꽁띠",
+        "description": "쑤저우센터와 동방지문을 구경하고 리꽁띠 물가를 걸어요. 두 구역 사이 이동 시간은 넉넉히 잡아봐요.",
+        "place_ids": [
+          "suzhou_suzhou_center",
+          "suzhou_oriental_gate",
+          "suzhou_ligong"
+        ],
+        "image_url": "./images/routes/suzhou_mag_002_afternoon.webp"
+      },
+      {
+        "time_label": "저녁",
+        "icon": "walk",
+        "title": "금계호 산책",
+        "description": "음악분수 앞 호숫가에서 금계호 서쪽 야경을 즐겨요. 분수 공연 여부는 따로 확인해요.",
+        "place_ids": [
+          "suzhou_jinji",
+          "suzhou_jinji_fountain"
+        ],
+        "image_url": "./images/routes/suzhou_mag_002_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "suzhou_mag_003",
+    "city_id": "suzhou",
+    "title": "#쑤저우 정원 투어",
+    "subtitle": "고전 정원과 호구를 하루에",
+    "body": "정원 산책부터 산탕제 야경까지, 쑤저우의 고즈넉한 풍경을 즐겨요. 많이 걷는 코스라 힘들면 호구는 쉬어 가도 좋아요.",
+    "tags": "정원,고전정원,입장권,야경",
+    "place_ids": "suzhou_zhuozheng,suzhou_shizilin,suzhou_yuxingji,suzhou_canglang,suzhou_huqiu,suzhou_shantang",
+    "thumbnail_url": "./images/magazines/suzhou_mag_003_thumb.webp",
+    "thumbnail_webp": "./images/magazines/suzhou_mag_003_card.webp",
+    "cover_image_url": "./images/magazines/suzhou_mag_003_thumb.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 3,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "garden",
+        "title": "졸정원 → 사자림",
+        "description": "졸정원과 사자림을 함께 둘러봐요. 두 정원 모두 날짜·시간대 입장권을 미리 예약해요.",
+        "place_ids": [
+          "suzhou_zhuozheng",
+          "suzhou_shizilin"
+        ],
+        "image_url": "./images/routes/suzhou_mag_003_morning.webp"
+      },
+      {
+        "time_label": "점심",
+        "icon": "noodle",
+        "title": "평강로 역사 거리 쑤저우 면",
+        "description": "운하 옆 평강로 역사 거리에서 쑤저우식 면 한 그릇으로 쉬어 가요. 영업 여부는 당일 확인해요.",
+        "place_ids": [
+          "suzhou_yuxingji"
+        ],
+        "image_url": "./images/routes/suzhou_mag_003_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "garden",
+        "title": "창랑정",
+        "description": "창랑정의 물길과 회랑을 따라 조용히 걸어요. 오래된 정원의 고즈넉한 분위기를 천천히 느껴봐요.",
+        "place_ids": [
+          "suzhou_canglang"
+        ],
+        "image_url": "./images/routes/suzhou_mag_003_afternoon.webp"
+      },
+      {
+        "time_label": "저녁",
+        "icon": "night",
+        "title": "호구 → 산탕제 야경",
+        "description": "호구의 탑을 보고 산탕제 운하 야경으로 마무리해요. 뱃놀이를 하고 싶다면 당일 운항을 확인해요.",
+        "place_ids": [
+          "suzhou_huqiu",
+          "suzhou_shantang"
+        ],
+        "image_url": "./images/routes/suzhou_mag_003_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "suzhou_mag_004",
+    "city_id": "suzhou",
+    "title": "#고장극 주인공",
+    "subtitle": "한푸 입고 운하를 걷는 하루",
+    "body": "한푸를 입고 핑장루 골목에서 여행 사진을 남겨요. 식사 뒤에는 평탄 공연을 들으며 쉬고, 사자림은 시간이 넉넉할 때만 들러요.",
+    "tags": "한푸,사진,운하,평탄",
+    "place_ids": "suzhou_xihua_hanfu,suzhou_pingjiang,suzhou_taohuayuan,suzhou_shizilin,suzhou_pipayu_pingtan",
+    "thumbnail_url": "./images/magazines/suzhou_mag_004_thumb.webp",
+    "thumbnail_webp": "./images/magazines/suzhou_mag_004_card.webp",
+    "cover_image_url": "./images/magazines/suzhou_mag_004_thumb.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 4,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "camera",
+        "title": "시화 한푸 체험 → 핑장루 산책·촬영",
+        "description": "시화에서 메이크업·촬영 시간을 예약하고 핑장루로 나가요. 옷 반납 시간과 촬영 포함 여부도 미리 확인해요.",
+        "place_ids": [
+          "suzhou_xihua_hanfu",
+          "suzhou_pingjiang"
+        ],
+        "image_url": "./images/routes/suzhou_mag_004_morning.webp"
+      },
+      {
+        "time_label": "점심",
+        "icon": "food",
+        "title": "타오화위안지에서 점심",
+        "description": "사진을 찍은 뒤 타오화위안지에서 쉬며 식사해요. 대기가 길면 공연 시간에 늦지 않도록 식사 시간을 조절해요.",
+        "place_ids": [
+          "suzhou_taohuayuan"
+        ],
+        "image_url": "./images/routes/suzhou_mag_004_lunch.webp"
+      },
+      {
+        "time_label": "오후 · 선택",
+        "icon": "garden",
+        "title": "시간이 남으면 사자림",
+        "description": "한푸 체험과 공연까지 하는 날엔 사자림은 선택 코스예요. 방문한다면 날짜·시간대 입장권을 미리 예약해요.",
+        "place_ids": [
+          "suzhou_shizilin"
+        ],
+        "image_url": "./images/routes/suzhou_mag_004_afternoon.webp"
+      },
+      {
+        "time_label": "저녁",
+        "icon": "art",
+        "title": "비파어 평탄 찻집 북관",
+        "description": "북관의 공연 회차와 좌석을 예약하고 앉아서 쉬어요. 특정 가수의 출연은 보장되지 않으니 예약 전에 확인해요.",
+        "place_ids": [
+          "suzhou_pipayu_pingtan"
+        ],
+        "image_url": "./images/routes/suzhou_mag_004_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "suzhou_mag_005",
+    "city_id": "suzhou",
+    "title": "#면 한 그릇, 디저트 한 입",
+    "subtitle": "쑤저우 면부터 시장의 달콤한 마무리",
+    "body": "면 한 그릇으로 시작해 닭발 간식과 요구르트, 시장의 탕수까지 맛봐요. 조금씩 나눠 먹고, 면집은 위싱지와 통더싱 중 하나만 골라요.",
+    "tags": "면,간식,디저트,시장",
+    "place_ids": "suzhou_yuxingji,suzhou_jijiao,suzhou_huamao,suzhou_shuangta,suzhou_daniang",
+    "thumbnail_url": "./images/magazines/suzhou_mag_005_thumb.webp",
+    "thumbnail_webp": "./images/magazines/suzhou_mag_005_card.webp",
+    "cover_image_url": "./images/magazines/suzhou_mag_005_thumb.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 5,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "noodle",
+        "title": "위싱지에서 면 한 그릇",
+        "description": "핑장루점의 주소는 仓街30号(창제 30호)예요. 지점명과 도로명이 달라요. 통더싱은 대신 고르는 면집이에요.",
+        "place_ids": [
+          "suzhou_yuxingji"
+        ],
+        "image_url": "./images/routes/suzhou_mag_005_morning.webp"
+      },
+      {
+        "time_label": "점심",
+        "icon": "food",
+        "title": "지자오가라에서 간식",
+        "description": "골목의 지자오가라에서 닭발 간식을 조금 맛봐요. 매운맛과 향신료를 먼저 물어보고, 다음 디저트 먹을 자리도 남겨요.",
+        "place_ids": [
+          "suzhou_jijiao"
+        ],
+        "image_url": "./images/routes/suzhou_mag_005_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "coffee",
+        "title": "화마오 요구르트",
+        "description": "가까운 화마오에서 요구르트를 나눠 먹으며 쉬어요. 메뉴와 알레르기 성분을 확인하고 무리하게 많이 주문하지 않아요.",
+        "place_ids": [
+          "suzhou_huamao"
+        ],
+        "image_url": "./images/routes/suzhou_mag_005_afternoon.webp"
+      },
+      {
+        "time_label": "저녁",
+        "icon": "mart",
+        "title": "쌍탑시장 → 다냥냥 탕수",
+        "description": "쌍탑시장을 구경하고 다냥냥의 달콤한 탕수로 마무리해요. 가게마다 마감이 다르니 늦기 전에 영업을 확인해요.",
+        "place_ids": [
+          "suzhou_shuangta",
+          "suzhou_daniang"
+        ],
+        "image_url": "./images/routes/suzhou_mag_005_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "suzhou_mag_006",
+    "city_id": "suzhou",
+    "title": "#쑤저우는 하룻밤 자야 해",
+    "subtitle": "운하 야경과 이른 아침을 잇는 1박 2일",
+    "body": "관첸제에서 저녁을 먹고 칠리산탕 야경을 즐겨요. 핑장푸 호텔에서 하룻밤 쉰 뒤, 다음 날 조용한 핑장루와 따뜻한 면으로 하루를 열어요.",
+    "tags": "1박2일,야경,호텔,운하",
+    "place_ids": "suzhou_guanqian,suzhou_songhelou_guanqian,suzhou_shantang,suzhou_pingjiang_hotel,suzhou_pingjiang,suzhou_tongdexing",
+    "thumbnail_url": "./images/magazines/suzhou_mag_006_thumb.webp",
+    "thumbnail_webp": "./images/magazines/suzhou_mag_006_card.webp",
+    "cover_image_url": "./images/magazines/suzhou_mag_006_thumb.webp",
+    "estimated_time": "1박 2일",
+    "recommended_time": "첫날 오후~다음 날 오전",
+    "difficulty": "보통",
+    "sort_order": 6,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "1일차 오후",
+        "icon": "shopping",
+        "title": "관첸제 산책",
+        "description": "관첸제에서 가볍게 구경하며 여행을 시작해요. 저녁 식사와 칠리산탕 이동을 생각해 쇼핑 시간은 여유 있게 조절해요.",
+        "place_ids": [
+          "suzhou_guanqian"
+        ],
+        "image_url": "./images/routes/suzhou_mag_006_afternoon.webp"
+      },
+      {
+        "time_label": "1일차 저녁",
+        "icon": "plate",
+        "title": "송학루 관첸제점 저녁",
+        "description": "송학루 관첸제점에서 저녁을 먹어요. 예약할 때 지점 주소와 저녁 영업시간을 다시 확인하고 메뉴는 현장에서 골라요.",
+        "place_ids": [
+          "suzhou_songhelou_guanqian"
+        ],
+        "image_url": "./images/routes/suzhou_mag_006_dinner.webp"
+      },
+      {
+        "time_label": "1일차 밤",
+        "icon": "night",
+        "title": "칠리산탕 야경",
+        "description": "운하에 비친 불빛을 보며 칠리산탕을 걸어요. 뱃놀이는 당일 운항·마지막 출항을 확인하고, 쉬는 날엔 산책해요.",
+        "place_ids": [
+          "suzhou_shantang"
+        ],
+        "image_url": "./images/routes/suzhou_mag_006_evening.webp"
+      },
+      {
+        "time_label": "1일차 숙박",
+        "icon": "hotel",
+        "title": "핑장푸 호텔에서 하룻밤",
+        "description": "핑장푸 호텔로 이동해 쉬어요. 객실 요금과 조식 포함 여부, 체크인·취소 조건은 예약 화면에서 확인해요.",
+        "place_ids": [
+          "suzhou_pingjiang_hotel"
+        ],
+        "image_url": "./images/routes/suzhou_mag_006_night.webp"
+      },
+      {
+        "time_label": "2일차 아침",
+        "icon": "noodle",
+        "title": "핑장루 산책 → 통더싱 아침",
+        "description": "다음 날 핑장루를 걷고 통더싱에서 아침 면을 먹어요. 이 구간은 다음 날 일정에 따로 담고 영업시간을 확인해요.",
+        "place_ids": [
+          "suzhou_pingjiang",
+          "suzhou_tongdexing"
+        ],
+        "image_url": "./images/routes/suzhou_mag_006_morning.webp"
+      }
+    ]
+  },
+  {
+    "id": "suzhou_mag_007",
+    "city_id": "suzhou",
+    "title": "#엄빠랑 천천히 쑤저우",
+    "subtitle": "정원 한 곳, 앉아서 듣는 공연, 짧은 산책",
+    "body": "졸정원 한 곳을 천천히 보고 평탄 공연을 들으며 앉아서 쉬어요. 통더싱에서 식사한 뒤에는 핑장루 식당 주변만 짧게 걸으며 마무리해요.",
+    "tags": "부모님,정원,평탄,휴식",
+    "place_ids": "suzhou_zhuozheng,suzhou_pipayu_pingtan,suzhou_tongdexing,suzhou_pingjiang",
+    "thumbnail_url": "./images/magazines/suzhou_mag_007_thumb.webp",
+    "thumbnail_webp": "./images/magazines/suzhou_mag_007_card.webp",
+    "cover_image_url": "./images/magazines/suzhou_mag_007_thumb.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "쉬움",
+    "sort_order": 7,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "garden",
+        "title": "졸정원을 천천히",
+        "description": "날짜·시간대 입장권을 미리 예약하고 졸정원 한 곳만 둘러봐요. 계단과 돌길에서는 서두르지 않고 중간에 쉬어 가요.",
+        "place_ids": [
+          "suzhou_zhuozheng"
+        ],
+        "image_url": "./images/routes/suzhou_mag_007_morning.webp"
+      },
+      {
+        "time_label": "점심 무렵",
+        "icon": "art",
+        "title": "비파어 평탄 북관에서 쉬기",
+        "description": "북관의 낮 공연 회차와 좌석을 먼저 확인해요. 앉아서 차와 공연을 즐기며 쉬고, 계단 이용 여부는 예약 때 물어봐요.",
+        "place_ids": [
+          "suzhou_pipayu_pingtan"
+        ],
+        "image_url": "./images/routes/suzhou_mag_007_lunch.webp"
+      },
+      {
+        "time_label": "오후 식사",
+        "icon": "noodle",
+        "title": "통더싱에서 따뜻한 면",
+        "description": "통더싱으로 이동해 늦은 점심을 먹어요. 공연 종료 시간에 맞춰 영업 여부를 확인하고, 이동이 힘들면 택시를 이용해요.",
+        "place_ids": [
+          "suzhou_tongdexing"
+        ],
+        "image_url": "./images/routes/suzhou_mag_007_afternoon.webp"
+      },
+      {
+        "time_label": "식사 후",
+        "icon": "walk",
+        "title": "핑장루 식당 주변만 짧게",
+        "description": "핑장루를 끝까지 걷지 않고 식당 주변 운하만 짧게 둘러봐요. 피곤하면 산책을 생략하고 바로 숙소나 역으로 이동해요.",
+        "place_ids": [
+          "suzhou_pingjiang"
+        ],
+        "image_url": "./images/routes/suzhou_mag_007_evening.webp"
+      }
+    ]
+  }
+]

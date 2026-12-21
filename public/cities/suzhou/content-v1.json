@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "sections": {
+    "home": {
+      "magazineTitle": "쑤저우 여행 매거진",
+      "magazineIds": [
+        "suzhou_mag_001",
+        "suzhou_mag_002"
+      ],
+      "hiddenMagazineIds": []
+    },
+    "extraGuides": [
+      {
+        "id": "suzhou_guide_museum",
+        "group": "transport",
+        "title": "박물관 예약",
+        "description": "쑤저우 여행 준비",
+        "visible": true,
+        "order": 1,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "한국 번호로도 예약할 수 있어요.",
+            "url": "",
+            "items": [],
+            "title": "입장 무료,",
+            "emphasis": "위챗 예약 필수",
+            "icon": "museum"
+          },
+          {
+            "type": "chips",
+            "text": "",
+            "url": "",
+            "items": [
+              "7일 전부터 예약",
+              "매일 8시 오픈",
+              "월요일 휴관",
+              "여권 원본 지참"
+            ]
+          },
+          {
+            "type": "steps",
+            "text": "빨간 동그라미를 차례로 누르면 돼요.",
+            "url": "",
+            "items": [],
+            "title": "예약 순서 · 옆으로 넘겨 보세요",
+            "icon": "ticket",
+            "steps": [
+              {
+                "title": "「苏州博物馆全预约」(쑤저우 박물관 예약)에서 本馆预约(본관 예약) 누르기",
+                "description": "서관에 가려면 西馆免费预约(서관 무료 예약)을 눌러요.",
+                "imageUrl": "./images/guides/museum_step_1.webp"
+              },
+              {
+                "title": "공지가 뜨면 确定(확인) 누르기",
+                "imageUrl": "./images/guides/museum_step_2.webp"
+              },
+              {
+                "title": "날짜와 시간을 고르고 预约参观门票(관람권 예약) 누르기",
+                "description": "可预约(예약 가능), 已约满(마감)으로 표시돼요.",
+                "imageUrl": "./images/guides/museum_step_3.webp"
+              },
+              {
+                "title": "개인정보 동의에 체크하고 手机号快捷登录(휴대폰 번호로 로그인) 누르기",
+                "imageUrl": "./images/guides/museum_step_4.webp"
+              },
+              {
+                "title": "위챗 번호 대신 Use Another Number 누르기",
+                "description": "위챗에 연결된 번호로 해도 돼요.",
+                "imageUrl": "./images/guides/museum_step_5.webp"
+              },
+              {
+                "title": "국가를 대한민국(+82)으로 바꾸고 한국 번호로 인증하기",
+                "description": "한국 번호로도 예약할 수 있어요.",
+                "imageUrl": "./images/guides/museum_step_6.webp"
+              },
+              {
+                "title": "10초 뒤 동의에 체크하고 确认，下一步(확인, 다음) 누르기",
+                "imageUrl": "./images/guides/museum_step_7.webp"
+              },
+              {
+                "title": "+添加参观者(관람자 추가)를 누르고, 실명인증 창에서 确定(확인) 누르기",
+                "imageUrl": "./images/guides/museum_step_8.webp"
+              },
+              {
+                "title": "证件类型(신분증 종류)을 护照(여권)로 바꾸고 영문 이름과 여권번호 입력하기",
+                "description": "동의에 체크하고 保存(저장)을 누른 뒤 确认预约(예약 확정)을 누르면 끝이에요.",
+                "imageUrl": "./images/guides/museum_step_9.webp"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "입장할 때 예약한 여권 원본을 보여주세요. 일행도 \"+添加参观者(관람자 추가)\"로 함께 추가할 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "wechat",
+            "text": "위챗에서 예약하기",
+            "url": "https://mp.weixin.qq.com/miniprogram/landing_page/YBJ0-_AL8wLuvu0h5K-yk9Lf/en",
+            "items": [],
+            "scheme": "weixin://dl/business/?t=4fdE2aHblpk"
+          }
+        ]
+      },
+      {
+        "id": "suzhou_guide_rail",
+        "group": "transport",
+        "title": "상하이에서 쑤저우 가는 법",
+        "description": "쑤저우 → 항저우 기차표와 서호 가는 법도 함께",
+        "visible": true,
+        "order": -2,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "쑤저우에서 항저우로 갈 때 서호가 첫 목적지라면 杭州东站(항저우동역) 도착부터 찾아보세요. 지하철 1호선으로 이어져요.",
+            "url": "",
+            "items": [],
+            "title": "쑤저우 → 항저우",
+            "emphasis": "서호까지 가는 법",
+            "icon": "train"
+          },
+          {
+            "type": "section",
+            "text": "고속철 출발역 · 쑤저우",
+            "url": "",
+            "items": [],
+            "icon": "station"
+          },
+          {
+            "type": "text",
+            "text": "항저우 가는 기차를 고를 때는 숙소에서 역까지 걸리는 시간도 비교해요. 관첸제·핑장루에 묵는다면 苏州站(쑤저우역)부터 살펴보세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "list",
+            "text": "",
+            "url": "",
+            "items": [
+              "쑤저우역까지는 관첸제 쪽 察院场(차위안창)에서 4호선으로 두 정거장이에요. 핑장루 남쪽은 相门(샹먼)에서 1호선을 타고 乐桥(러차오)에서 4호선으로 갈아타세요.",
+              "쑤저우북역 출발 시간이 더 잘 맞으면 쑤저우역에서 2호선으로 갈아타 高铁苏州北站(가오톄 쑤저우북역)에서 내려요.",
+              "금계호 쪽이라면 苏州园区站(쑤저우위안취역)도 살펴보세요. 1호선 东方之门(둥팡즈먼)에서 3호선으로 갈아타 苏州园区火车站(쑤저우위안취 기차역)에서 내려요."
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "아래 버튼은 苏州站(쑤저우역) 출발이에요. 苏州北站(쑤저우북역)이나 苏州园区站(쑤저우위안취역)에서 타려면 출발역을 바꾸세요. 날짜와 소요 시간을 비교하고, 숙소를 나서기 전에 예매한 역 이름을 꼭 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "쑤저우역 → 항저우동역 기차표 보기",
+            "url": "https://kr.trip.com/trains/china/list?departureStationName=%EC%91%A4%EC%A0%80%EC%9A%B0&arrivalStationName=%ED%95%AD%EC%A0%80%EC%9A%B0%EB%8F%99&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&curr=KRW&departureStationCode=CN001SZH&arrivalStationCode=CN001HGH&highSpeedOnly=1&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "항저우동역에 내리면 火车东站(훠처둥잔)에서 지하철 1호선 湘湖(샹후) 방면을 타세요. 龙翔桥(룽샹차오)에서 내려 서호 동쪽 湖滨(후빈)까지 걸어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "hero",
+            "text": "",
+            "url": "",
+            "items": [],
+            "title": "상하이 → 쑤저우",
+            "emphasis": "고속철로 약 30분",
+            "icon": "train"
+          },
+          {
+            "type": "route",
+            "text": "출발역과 도착역",
+            "url": "",
+            "items": [],
+            "columns": [
+              [
+                "上海虹桥\n상하이 홍차오역",
+                "上海站\n상하이역"
+              ],
+              [
+                "苏州站\n쑤저우역\n구시가지\n관전가(관첸제)\n평강로(핑장로) 역사 거리",
+                "苏州园区站\n쑤저우 위안취역\n금계호(진지후)",
+                "苏州北站\n쑤저우 북역\n외곽, 시내까지 따로 이동"
+              ]
+            ]
+          },
+          {
+            "type": "section",
+            "text": "공항에서 바로 갈 때",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "transit",
+            "text": "",
+            "url": "",
+            "title": "방법 1 · 푸동공항에서 (공항철도)",
+            "items": [
+              "26위안",
+              "약 40분",
+              "06:00~22:15"
+            ],
+            "stops": [
+              {
+                "title": "푸동공항",
+                "subtitle": "浦东机场",
+                "icon": "plane",
+                "placeId": "pvg_t2",
+                "cityId": "shanghai"
+              },
+              {
+                "title": "공항철도",
+                "subtitle": "市域机场线",
+                "icon": "train"
+              },
+              {
+                "title": "홍차오공항 2터미널",
+                "subtitle": "虹桥2号航站楼",
+                "icon": "plane",
+                "placeId": "hongqiao_airport",
+                "cityId": "shanghai"
+              }
+            ],
+            "steps": [
+              {
+                "title": "도착 후 市域铁(공항철도) 표지판을 따라 2층으로 이동",
+                "imageUrl": "./images/guides/airlink_step_1.webp"
+              },
+              {
+                "title": "2번 게이트를 지나 약 5분 직진",
+                "imageUrl": "./images/guides/airlink_step_2.webp"
+              },
+              {
+                "title": "6号口(6번 게이트)에서 엘리베이터로 내려가기",
+                "imageUrl": "./images/guides/airlink_step_3.webp"
+              },
+              {
+                "title": "발권기에서 市域机场线(공항철도) 선택",
+                "imageUrl": "./images/guides/airlink_step_4.webp",
+                "description": "알리페이 상하이 교통카드 QR이 있으면 표 없이 바로 타요."
+              },
+              {
+                "title": "목적지 虹桥2号航站楼(홍차오공항 2터미널) 확인 후 26위안 결제",
+                "imageUrl": "./images/guides/airlink_step_5.webp"
+              },
+              {
+                "title": "进站检票(입구 개찰구)로 들어가기",
+                "imageUrl": "./images/guides/airlink_step_6.webp"
+              },
+              {
+                "title": "약 40분 뒤 虹桥2号航站楼(홍차오공항 2터미널)에서 내리기",
+                "imageUrl": "./images/guides/airlink_step_7.webp",
+                "description": "여기서 아래 방법 2로 홍차오기차역까지 가요."
+              },
+              {
+                "title": "시간표",
+                "imageUrl": "./images/guides/airlink_timetable.webp",
+                "description": "2026년 4월 1일부터 · 푸동 출발 06:00~22:15",
+                "icon": "info"
+              }
+            ]
+          },
+          {
+            "type": "transit",
+            "text": "",
+            "url": "",
+            "title": "방법 2 · 홍차오공항 2터미널 → 홍차오기차역",
+            "items": [],
+            "stops": [
+              {
+                "title": "홍차오공항 2터미널",
+                "subtitle": "虹桥机场T2",
+                "icon": "plane",
+                "placeId": "hongqiao_airport",
+                "cityId": "shanghai"
+              },
+              {
+                "title": "홍차오기차역",
+                "subtitle": "上海虹桥站",
+                "icon": "station",
+                "placeId": "hongqiao_railway_station",
+                "cityId": "shanghai"
+              }
+            ],
+            "notes": [
+              "걸어서 약 10~15분 (실내 연결 통로, 표지판 虹桥火车站(홍차오기차역) 따라가기)",
+              "지하철 2·10호선으로 한 정거장 (虹桥2号航站楼(홍차오공항 2터미널역) → 虹桥火车站(홍차오기차역))"
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "비행기 도착 후 1시간 이상 여유를 두고 열차를 고르세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "홍차오역 출발 기차표 보기",
+            "url": "https://kr.trip.com/trains/china/list?departureStationName=%EC%83%81%ED%95%98%EC%9D%B4%20%ED%9B%99%EC%B0%A8%EC%98%A4&arrivalStationName=%EC%91%A4%EC%A0%80%EC%9A%B0&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&curr=KRW&departureStationCode=CN001AOH&arrivalStationCode=CN001SZH&highSpeedOnly=1&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21056562",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "상하이역 출발 기차표 보기",
+            "url": "https://kr.trip.com/trains/china/list?departureStationName=%EC%83%81%ED%95%98%EC%9D%B4&arrivalStationName=%EC%91%A4%EC%A0%80%EC%9A%B0&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&curr=KRW&departureStationCode=CN001SHH&arrivalStationCode=CN001SZH&highSpeedOnly=1&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21056562",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "suzhou_guide_gardens",
+        "group": "transport",
+        "title": "정원 입장권 팁",
+        "description": "쑤저우 여행 준비",
+        "visible": true,
+        "order": -1,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "줘정위안(졸정원)·스쯔린(사자림)은 날짜와 시간대를 정해서 예약해요.",
+            "url": "",
+            "items": [],
+            "title": "쑤저우 정원,",
+            "emphasis": "입장권은 미리 예약"
+          },
+          {
+            "type": "chips",
+            "text": "",
+            "url": "",
+            "items": [
+              "시간대 예약",
+              "온라인 예약",
+              "성수기·공휴일 시간 변동"
+            ]
+          },
+          {
+            "type": "section",
+            "text": "시내 정원",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "suzhou",
+            "placeIds": [
+              "suzhou_zhuozheng",
+              "suzhou_shizilin",
+              "suzhou_canglang",
+              "suzhou_huqiu"
+            ],
+            "tips": {
+              "suzhou_zhuozheng": "날짜·시간대 예약 필수",
+              "suzhou_shizilin": "날짜·시간대 예약 필수 · 바위 구간 미끄럼 주의",
+              "suzhou_huqiu": "계단이 많아 편한 신발 추천"
+            }
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "section",
+            "text": "근교 수향마을",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "suzhou",
+            "placeIds": [
+              "suzhou_tongli",
+              "suzhou_zhouzhuang"
+            ],
+            "tips": {
+              "suzhou_tongli": "시내에서 멀어요 · 반나절 이상",
+              "suzhou_zhouzhuang": "시내에서 멀어요 · 왕복 교통 먼저 확인"
+            }
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "callout",
+            "text": "박물관 예약과 정원 입장권은 따로예요. 두 곳 시간이 겹치지 않게 잡으세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "suzhou_guide_subway",
+        "group": "transport",
+        "title": "쑤저우 지하철",
+        "description": "짐 검사부터 알리페이 QR 탑승까지",
+        "visible": true,
+        "order": 4,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "안전검사부터 QR 탑승까지 꼭 필요한 것만 정리했어요.",
+            "url": "",
+            "items": [],
+            "title": "쑤저우 지하철,",
+            "emphasis": "핵심만 빠르게",
+            "icon": "train"
+          },
+          {
+            "type": "section",
+            "text": "1. 입장할 때 짐 검사",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "list",
+            "text": "",
+            "url": "",
+            "items": [
+              "개찰구 앞에서 가방을 X-ray로 검사해요.",
+              "음료는 한 모금 마셔보라고 할 수 있어요.",
+              "출퇴근 시간엔 줄이 길어요."
+            ]
+          },
+          {
+            "type": "section",
+            "text": "2. 환승",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "callout",
+            "text": "바닥·천장의 노선 색상 선만 따라가세요. 한자 표지판은 읽지 않아도 돼요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "section",
+            "text": "3. 출구",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "list",
+            "text": "",
+            "url": "",
+            "items": [
+              "나가기 전 역 안 주변 지도(街区图)를 확인하세요.",
+              "고덕지도 도보 안내를 켜면 출구 번호가 나와요."
+            ]
+          },
+          {
+            "type": "section",
+            "text": "4. 알리페이 QR 개찰구",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "text",
+            "text": "알리페이 出行(교통·Transport) 탭에서 쑤저우 지하철 QR을 켜세요. 한국 신용카드를 연결해 두면 바로 탑승돼요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "steps",
+            "text": "",
+            "url": "",
+            "items": [],
+            "steps": [
+              {
+                "title": "알리페이 앱 켜기",
+                "description": "휴대폰에서 알리페이(Alipay) 앱을 열어주세요.",
+                "imageUrl": "./images/guides/subway_step_1.webp"
+              },
+              {
+                "title": "‘교통’ 누르기",
+                "description": "홈 위쪽 메뉴에서 出行(교통·Transport)을 눌러주세요. 왼쪽 위 도시가 ‘소주 시’인지 확인하세요.",
+                "imageUrl": "./images/guides/subway_step_2.webp"
+              },
+              {
+                "title": "地铁(지하철) 탭 누르기",
+                "description": "公交(버스) 화면이 먼저 떠요. 地铁(지하철) 탭으로 바꾸고 도시가 ‘소주 시’인지 한 번 더 확인하세요.",
+                "imageUrl": "./images/guides/subway_step_3.webp"
+              },
+              {
+                "title": "처음 한 번만 활성화",
+                "description": "QR 대신 파란 버튼(Get now)이 보이면 누르고 약관에 동의하세요.",
+                "imageUrl": "./images/guides/subway_step_4.webp"
+              },
+              {
+                "title": "QR을 개찰구에 대기",
+                "description": "들어갈 때 한 번, 나갈 때 한 번 같은 QR을 찍으세요. 가게 결제용 QR과는 달라요.",
+                "imageUrl": "./images/guides/subway_step_5.webp"
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "옆으로 넘겨 확인하세요. 사진은 상하이 예시 화면이에요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "suzhou_guide_hotel",
+        "group": "payment",
+        "title": "쑤저우 숙소 지역",
+        "description": "관전가(관첸제)·평강로(핑장로) 역사 거리·금계호(진지후) 중 내 동선에 맞추기",
+        "visible": true,
+        "order": 5,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "관전가(관첸제)·평강로(핑장로) 역사 거리·금계호(진지후) 중 내 동선에 맞추기",
+            "url": "",
+            "items": [],
+            "emphasis": "쑤저우 숙소 지역",
+            "icon": "hotel"
+          },
+          {
+            "type": "section",
+            "text": "관전가(관첸제)(观前街) 권역",
+            "url": "",
+            "items": [],
+            "icon": "hotel"
+          },
+          {
+            "type": "text",
+            "text": "구시가지 관광과 식사·쇼핑을 한 동선에 묶고 싶을 때 비교하기 좋아요. 번화가 가까이는 저녁에도 편리하지만 사람과 소음이 많을 수 있어요. 지도상 거리뿐 아니라 객실이 큰길 쪽인지, 지하철 출구부터 캐리어를 끌고 갈 수 있는 길인지 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "관전가(관첸제) 주변 호텔 보기",
+            "url": "https://kr.trip.com/hotels/suzhou-guanqian-street/hotels-c14m4191250/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21056562",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "section",
+            "text": "평강로(핑장로) 역사 거리(平江路) 권역",
+            "url": "",
+            "items": [],
+            "icon": "hotel"
+          },
+          {
+            "type": "text",
+            "text": "수로와 골목을 아침·저녁에 걸으며 구시가지 분위기를 즐기고 싶을 때 좋아요. 다만 골목 안 숙소는 차량이 문 앞까지 못 들어가거나 짐을 들고 걸어야 할 수 있어요. 예약 전에 차량 하차 지점, 엘리베이터 유무와 밤 소음을 숙소에 물어보세요. 관전가(관첸제)와 가까운 권역이므로 주소와 실제 입구를 함께 비교하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "평강로(핑장로) 역사 거리 주변 호텔 보기",
+            "url": "https://kr.trip.com/hotels/suzhou-pingjiang-road-historic-block/hotels-c14m4191169/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21056562",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "section",
+            "text": "금계호(진지후)(金鸡湖) 권역",
+            "url": "",
+            "items": [],
+            "icon": "hotel"
+          },
+          {
+            "type": "text",
+            "text": "호숫가 산책·현대적인 상권 위주 일정에 잘 맞아요. 대신 구시가지 정원·평강로(핑장로) 역사 거리까지 이동이 생기고, 같은 금계호(진지후) 이름이어도 호수 건너편이면 동선이 달라져요. 기존 하오픽 장소에 등록된 파크 하얏트 쑤저우(苏州柏悦酒店), 苏州金鸡湖英迪格酒店(호텔 인디고 쑤저우 진지 호수 바이 IHG)를 위치 비교 예시로 볼 수 있어요. 가격이나 호수 전망 객실을 보장하는 추천은 아니에요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "금계호(진지후) 주변 호텔 보기",
+            "url": "https://kr.trip.com/hotels/suzhou-jinji-lake/hotels-c14m9120018/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21056562",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "section",
+            "text": "예약 전 확인",
+            "url": "",
+            "items": [],
+            "icon": "hotel"
+          },
+          {
+            "type": "callout",
+            "text": "숙소의 정확한 중국어 이름·주소, 여권 체크인 가능 여부, 취소 조건, 조식과 객실 조건을 예약처와 숙소에서 확인하세요. 첫 관광지와 이용할 철도역까지의 실제 경로를 비교하고, 숙박 요금은 여행 날짜를 넣어 조회하세요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "suzhou_guide_souvenir",
+        "group": "payment",
+        "title": "쑤저우 기념품",
+        "description": "비단·벽라춘 차·전통 과자 고르는 법",
+        "visible": true,
+        "order": 6,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "비단·벽라춘 차·전통 과자 고르는 법",
+            "url": "",
+            "items": [],
+            "emphasis": "쑤저우 기념품",
+            "icon": "gift"
+          },
+          {
+            "type": "text",
+            "text": "스카프나 작은 소품은 짐 부담이 적어요. 촉감이나 “실크”라는 설명만으로 판단하지 말고, 소재 표시의 桑蚕丝(뽕누에 실크)와 혼방 여부·세탁 방법을 확인하세요. 관전가(관첸제)(观前街) 쇼핑 동선에서 매장을 비교하고 영수증을 보관하세요.",
+            "url": "",
+            "items": [],
+            "title": "비단(丝绸)",
+            "imageUrl": "./images/guides/suzhou_souvenir_silk.webp"
+          },
+          {
+            "type": "text",
+            "text": "차를 좋아하는 사람에게 줄 선물로 살펴보세요. 관전가(관첸제)의 차 전문점에서 산지·수확 시기·보관 방법과 밀봉 상태를 확인하고 소포장부터 비교하면 좋아요. “벽라춘” 이름만으로 특정 산지나 등급을 단정하지 말고 제품 표시를 확인하세요.",
+            "url": "",
+            "items": [],
+            "title": "벽라춘 차(碧螺春)",
+            "imageUrl": "./images/guides/suzhou_souvenir_tea.webp"
+          },
+          {
+            "type": "text",
+            "text": "관전가(관첸제)에서 포장 과자·선물 상자를 비교하거나, 평강로(핑장로) 역사 거리(平江路)를 걸으며 전통 간식을 맛본 뒤 고르세요. 바로 먹는 떡·과자와 오래 보관할 수 있는 포장 제품은 달라요. 제조일·보관 조건·소비기한과 원재료를 확인하고, 선물은 이동 중 쉽게 부서지지 않는 포장을 고르세요.",
+            "url": "",
+            "items": [],
+            "title": "쑤저우 전통 과자(苏式糕点)",
+            "imageUrl": "./images/guides/suzhou_souvenir_pastry.webp"
+          },
+          {
+            "type": "section",
+            "text": "어디서 얼마나 살까?",
+            "url": "",
+            "items": [],
+            "icon": "gift"
+          },
+          {
+            "type": "callout",
+            "text": "여러 상품을 비교하려면 관전가(관첸제), 수로 산책과 간식 구입을 함께 하려면 평강로(핑장로) 역사 거리를 동선에 넣어보세요. 특정 가게의 재고·가격·영업시간은 방문 전에 지도와 매장에서 확인하세요. 같은 무게·소재·포장 조건으로 비교하고 품질이 확인되지 않은 고가 상품은 바로 결제하지 마세요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      }
+    ]
+  }
+}

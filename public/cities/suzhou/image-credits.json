@@ -1,0 +1,715 @@
+{
+  "checked_on": "2026-11-09",
+  "images": [
+    {
+      "files": [
+        "images/places/suzhou_zhuozheng.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Humble_Administrator%27s_Garden_Suzhou_November_2017_008.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Humble_Administrator%27s_Garden_Suzhou_November_2017_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Humble_Administrator%27s_Garden_Suzhou_November_2017_008.jpg/1280px-Humble_Administrator%27s_Garden_Suzhou_November_2017_008.jpg",
+      "title": "File:Humble Administrator's Garden Suzhou November 2017 008.jpg",
+      "author": "King of Hearts",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 960,
+      "sha256": "6b71806047d2854e60840f04778398193751e98548d64e37cd9c82067578b1c4",
+      "used_by": [
+        "suzhou_zhuozheng:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_museum.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzhou_Museum_-_new_buildings.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Suzhou_Museum_-_new_buildings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Suzhou_Museum_-_new_buildings.jpg/1280px-Suzhou_Museum_-_new_buildings.jpg",
+      "title": "File:Suzhou Museum - new buildings.jpg",
+      "author": "\n\n\nThis illustration was made by Peter Potrowl.\nPlease credit this with : © Peter Potrowl in the immediate vicinity of the image. A link to my website sitemai.eu would be much appreciated but isn't mandatory.\nAn email to\n\nPeter Potrowl would be appreciated too.\nDo not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain.\nIf you would like special permission to use, license, or purchase the image please contact me Peter Potrowl to negotiate terms.\nMore free pictures in my website. Donations are accepted here and here.\n\n (talk)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY 3.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 960,
+      "sha256": "3741a2a845db65577ae36397e02dbaf71ff290b16746cf018c4ce9f772fed1a5",
+      "used_by": [
+        "suzhou_museum:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_shizilin.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lion_Grove_Garden_Suzhou_November_2017_009.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lion_Grove_Garden_Suzhou_November_2017_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Lion_Grove_Garden_Suzhou_November_2017_009.jpg/1280px-Lion_Grove_Garden_Suzhou_November_2017_009.jpg",
+      "title": "File:Lion Grove Garden Suzhou November 2017 009.jpg",
+      "author": "King of Hearts",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 854,
+      "sha256": "53144b6d435543bc55e153f0f31a1fd8e04002a68f64eacc388d0a24bee376f2",
+      "used_by": [
+        "suzhou_shizilin:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_pingjiang.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Riverside_of_Pingjiang_Road,_Gusu,_Suzhou,_Jiangsu,_China,_215000.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Riverside_of_Pingjiang_Road%2C_Gusu%2C_Suzhou%2C_Jiangsu%2C_China%2C_215000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Riverside_of_Pingjiang_Road%2C_Gusu%2C_Suzhou%2C_Jiangsu%2C_China%2C_215000.jpg/1280px-Riverside_of_Pingjiang_Road%2C_Gusu%2C_Suzhou%2C_Jiangsu%2C_China%2C_215000.jpg",
+      "title": "File:Riverside of Pingjiang Road, Gusu, Suzhou, Jiangsu, China, 215000.jpg",
+      "author": "song songroov",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY 3.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c45666082b25e3754b319087e9b952e03fc44a7b9441c0e0a222e5ce781a3ba2",
+      "used_by": [
+        "suzhou_pingjiang:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_guanqian.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gate_of_Guanqian_Street.JPG",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Gate_of_Guanqian_Street.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gate_of_Guanqian_Street.JPG/1280px-Gate_of_Guanqian_Street.JPG",
+      "title": "File:Gate of Guanqian Street.JPG",
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 960,
+      "sha256": "2edbe92256245238d00b9c52de16afeab791c589a5cf90db321125b689dc5b50",
+      "used_by": [
+        "suzhou_guanqian:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_shantang.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_shantang_street_canal_2023.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/1_shantang_street_canal_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/1_shantang_street_canal_2023.jpg/1280px-1_shantang_street_canal_2023.jpg",
+      "title": "File:1 shantang street canal 2023.jpg",
+      "author": "Chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 853,
+      "sha256": "63dc64ef0b80475762a24b8d6e77a3beac0e7a38b663195bccb3de6fa7a674ca",
+      "used_by": [
+        "suzhou_shantang:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_jinji.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jinji_Lake_Suzhou_November_2017_002.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Jinji_Lake_Suzhou_November_2017_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Jinji_Lake_Suzhou_November_2017_002.jpg/1280px-Jinji_Lake_Suzhou_November_2017_002.jpg",
+      "title": "File:Jinji Lake Suzhou November 2017 002.jpg",
+      "author": "King of Hearts",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 960,
+      "sha256": "3e75072de0c3548bfb967222cbb286490b7884cf43a8e71bf95cd0cb4a1761c7",
+      "used_by": [
+        "suzhou_jinji:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_oriental_gate.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gate_of_the_Orient_DJI_0347_(2).jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Gate_of_the_Orient_DJI_0347_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gate_of_the_Orient_DJI_0347_%282%29.jpg/1280px-Gate_of_the_Orient_DJI_0347_%282%29.jpg",
+      "title": "File:Gate of the Orient DJI 0347 (2).jpg",
+      "author": "David290",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 960,
+      "sha256": "dc1d2c86b3f043afc0c5cef33ec8bc82a29232b8bc981edaad46cd4f4c6e3cd1",
+      "used_by": [
+        "suzhou_oriental_gate:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_canglang.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canglang_Pavilion_1.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Canglang_Pavilion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Canglang_Pavilion_1.jpg/1280px-Canglang_Pavilion_1.jpg",
+      "title": "File:Canglang Pavilion 1.jpg",
+      "author": "Chinatravelsavvy",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 3.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 960,
+      "sha256": "9c14ec651b9e962052e9a00816e36958bc1585217e20e47765cfc4b25ddde089",
+      "used_by": [
+        "suzhou_canglang:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_suzhou_center.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzhou_Center.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Suzhou_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Suzhou_Center.jpg/1280px-Suzhou_Center.jpg",
+      "title": "File:Suzhou Center.jpg",
+      "author": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 960,
+      "sha256": "3814c093b125c32529093647d84ab52fbd4de3ba1ee3cf4ddc0f54ec3fa2960c",
+      "used_by": [
+        "suzhou_suzhou_center:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_huqiu.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Postcard-like_view_in_the_gardens_of_the_Hu_Qiu_Shan_(Suzhou,_China).jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Postcard-like_view_in_the_gardens_of_the_Hu_Qiu_Shan_%28Suzhou%2C_China%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Postcard-like_view_in_the_gardens_of_the_Hu_Qiu_Shan_%28Suzhou%2C_China%29.jpg/1280px-Postcard-like_view_in_the_gardens_of_the_Hu_Qiu_Shan_%28Suzhou%2C_China%29.jpg",
+      "title": "File:Postcard-like view in the gardens of the Hu Qiu Shan (Suzhou, China).jpg",
+      "author": "No machine-readable author provided. Mr. Tickle assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 3.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1280,
+      "height": 850,
+      "sha256": "7f27eff3306781943c33bef0eaab4066732f77952f67e30ec071f235b06ddaf0",
+      "used_by": [
+        "suzhou_huqiu:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_tongli.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tongli_Canal_Boats_(38958363040).jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tongli_Canal_Boats_%2838958363040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tongli_Canal_Boats_%2838958363040%29.jpg",
+      "title": "File:Tongli Canal Boats (38958363040).jpg",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY 2.0",
+      "downloaded_on": "2026-11-09",
+      "width": 1024,
+      "height": 768,
+      "sha256": "7af7bcfa8bc81a940066ec60c58619245fb3b011a831062c1c2d646ffad79479",
+      "used_by": [
+        "suzhou_tongli:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/places/suzhou_zhouzhuang.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canal_in_Zhouzhuang_China.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Canal_in_Zhouzhuang_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Canal_in_Zhouzhuang_China.jpg",
+      "title": "File:Canal in Zhouzhuang China.jpg",
+      "author": "Jayrod422",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Wikimedia 제공 1200px 이미지의 크기·픽셀을 유지한 무손실 WebP 변환. 자르기 없음.",
+      "derivative_license": "CC BY-SA 3.0",
+      "downloaded_on": "2026-11-09",
+      "width": 640,
+      "height": 480,
+      "sha256": "0dd5bea56328af6006070dfa51dcda5e1512ebbeaafae6360c085efac3d059eb",
+      "used_by": [
+        "suzhou_zhouzhuang:thumbnail_url"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/airlink_step_1.webp"
+      ],
+      "source_url": "",
+      "original_image_url": "",
+      "download_url": "",
+      "title": "공항철도 1단계",
+      "author": "상하이람머 제공",
+      "license": "제공 사진",
+      "license_url": "",
+      "changes": "사용자가 제공한 앱용 WebP 사본",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-10",
+      "width": 600,
+      "height": 766,
+      "sha256": "52c67f0a2879f05f6ea326bf3083e02c4135bfcc1e2e49532ae01dfbcd419b60",
+      "used_by": [
+        "suzhou_guide_rail:airlink"
+      ],
+      "original_files": [
+        "images/guides/airlink_step_1.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/airlink_step_2.webp"
+      ],
+      "source_url": "",
+      "original_image_url": "",
+      "download_url": "",
+      "title": "공항철도 2단계",
+      "author": "상하이람머 제공",
+      "license": "제공 사진",
+      "license_url": "",
+      "changes": "사용자가 제공한 앱용 WebP 사본",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-10",
+      "width": 600,
+      "height": 479,
+      "sha256": "5cea10ee5bf438ba02412e09012ff52f874e24a78c1fbb5a43a22e5254b01b7e",
+      "used_by": [
+        "suzhou_guide_rail:airlink"
+      ],
+      "original_files": [
+        "images/guides/airlink_step_2.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/airlink_step_3.webp"
+      ],
+      "source_url": "",
+      "original_image_url": "",
+      "download_url": "",
+      "title": "공항철도 3단계",
+      "author": "상하이람머 제공",
+      "license": "제공 사진",
+      "license_url": "",
+      "changes": "사용자가 제공한 앱용 WebP 사본",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-10",
+      "width": 600,
+      "height": 766,
+      "sha256": "d102506fa38d27e4f55d98b5417a953d180bc6888901cc37595f531a041fb224",
+      "used_by": [
+        "suzhou_guide_rail:airlink"
+      ],
+      "original_files": [
+        "images/guides/airlink_step_3.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/airlink_step_4.webp"
+      ],
+      "source_url": "",
+      "original_image_url": "",
+      "download_url": "",
+      "title": "공항철도 4단계",
+      "author": "상하이람머 제공",
+      "license": "제공 사진",
+      "license_url": "",
+      "changes": "사용자가 제공한 앱용 WebP 사본",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-10",
+      "width": 600,
+      "height": 766,
+      "sha256": "114c81d8fc0530310959f283371d0fd3b9cf0ffc96a48c9fce88f49479a31719",
+      "used_by": [
+        "suzhou_guide_rail:airlink"
+      ],
+      "original_files": [
+        "images/guides/airlink_step_4.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/airlink_step_5.webp"
+      ],
+      "source_url": "",
+      "original_image_url": "",
+      "download_url": "",
+      "title": "공항철도 5단계",
+      "author": "상하이람머 제공",
+      "license": "제공 사진",
+      "license_url": "",
+      "changes": "사용자가 제공한 앱용 WebP 사본",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-10",
+      "width": 600,
+      "height": 766,
+      "sha256": "2e7aa8a221404e98755f13349bead6bedacf8248418469ee0e523463515ff3b5",
+      "used_by": [
+        "suzhou_guide_rail:airlink"
+      ],
+      "original_files": [
+        "images/guides/airlink_step_5.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/airlink_step_6.webp"
+      ],
+      "source_url": "",
+      "original_image_url": "",
+      "download_url": "",
+      "title": "공항철도 6단계",
+      "author": "상하이람머 제공",
+      "license": "제공 사진",
+      "license_url": "",
+      "changes": "사용자가 제공한 앱용 WebP 사본",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-10",
+      "width": 600,
+      "height": 766,
+      "sha256": "74a922c8d186f2d0250f12bd6dd8c53e1043bd419ba0b5011c8c739fb6f6264d",
+      "used_by": [
+        "suzhou_guide_rail:airlink"
+      ],
+      "original_files": [
+        "images/guides/airlink_step_6.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/airlink_step_7.webp"
+      ],
+      "source_url": "",
+      "original_image_url": "",
+      "download_url": "",
+      "title": "공항철도 7단계",
+      "author": "상하이람머 제공",
+      "license": "제공 사진",
+      "license_url": "",
+      "changes": "사용자가 제공한 앱용 WebP 사본",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-10",
+      "width": 600,
+      "height": 766,
+      "sha256": "8d51d48e0c6f64331b7a37ad756a644e0d10eb6e5146b7625069865d81bacbe4",
+      "used_by": [
+        "suzhou_guide_rail:airlink"
+      ],
+      "original_files": [
+        "images/guides/airlink_step_7.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/airlink_timetable.webp"
+      ],
+      "source_url": "",
+      "original_image_url": "",
+      "download_url": "",
+      "title": "공항철도 시간표",
+      "author": "상하이 지하철(上海地铁) 공식 안내",
+      "license": "제공 사진",
+      "license_url": "",
+      "changes": "사용자가 제공한 앱용 WebP 사본",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-10",
+      "width": 600,
+      "height": 766,
+      "sha256": "da456e34e08b52fd51f2cb67dcde421648a1b722ef7ead301b9beb30dbb290a2",
+      "used_by": [
+        "suzhou_guide_rail:airlink"
+      ],
+      "original_files": [
+        "images/guides/airlink_timetable.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/suzhou_souvenir_silk.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Silk_raw_01a.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Silk_raw_01a.jpg",
+      "download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silk_raw_01a.jpg?width=800",
+      "title": "File:Silk raw 01a.jpg",
+      "author": "Kuebi = Armin Kübelbeck",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "앱용 사본: 정사각형으로 가운데를 잘라 480px로 줄이고 WebP(품질 82)로 변환. 원본과 작가·라이선스는 source_url 참조.",
+      "derivative_license": "CC BY-SA 3.0",
+      "downloaded_on": "2026-11-26",
+      "width": 480,
+      "height": 480,
+      "sha256": "5d3b8ba774eaedd0e18609c87eb7f93ef693f75d07a011ab97e8cb110a0dc473",
+      "used_by": [
+        "suzhou_guide_souvenir:silk"
+      ],
+      "original_files": [
+        "images/guides/suzhou_souvenir_silk.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/suzhou_souvenir_tea.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzhou_Biluochun_%E8%8B%8F%E5%B7%9E%E7%A2%A7%E8%9E%BA%E6%98%A5.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Suzhou_Biluochun_%E8%8B%8F%E5%B7%9E%E7%A2%A7%E8%9E%BA%E6%98%A5.jpg",
+      "download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzhou_Biluochun_%E8%8B%8F%E5%B7%9E%E7%A2%A7%E8%9E%BA%E6%98%A5.jpg?width=800",
+      "title": "File:Suzhou Biluochun 苏州碧螺春.jpg",
+      "author": "Qirille",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "앱용 사본: 정사각형으로 가운데를 잘라 480px로 줄이고 WebP(품질 82)로 변환. 원본과 작가·라이선스는 source_url 참조.",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-26",
+      "width": 480,
+      "height": 480,
+      "sha256": "3714332ac78ff3e4222ed1072cce42f034e854a2e403c9588c372a002e5199be",
+      "used_by": [
+        "suzhou_guide_souvenir:tea"
+      ],
+      "original_files": [
+        "images/guides/suzhou_souvenir_tea.webp"
+      ]
+    },
+    {
+      "files": [
+        "images/guides/suzhou_souvenir_pastry.webp"
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ginkgo_Suzhou-style_mooncakes.jpg",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Ginkgo_Suzhou-style_mooncakes.jpg",
+      "download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginkgo_Suzhou-style_mooncakes.jpg?width=800",
+      "title": "File:Ginkgo Suzhou-style mooncakes.jpg",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0 1.0 Universal",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "앱용 사본: 정사각형으로 가운데를 잘라 480px로 줄이고 WebP(품질 82)로 변환. 원본과 작가·라이선스는 source_url 참조.",
+      "derivative_license": "",
+      "downloaded_on": "2026-11-26",
+      "width": 480,
+      "height": 480,
+      "sha256": "5c081d5bf0f7b2a5999a81bf093ea750216fc9fb1db5ec336d38edec6abaa45c",
+      "used_by": [
+        "suzhou_guide_souvenir:pastry"
+      ],
+      "original_files": [
+        "images/guides/suzhou_souvenir_pastry.webp"
+      ]
+    }
+  ],
+  "missing_place_images": [
+    {
+      "id": "suzhou_shiquan",
+      "name": "스취안제",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_shuangta",
+      "name": "솽탑시장",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_ligong",
+      "name": "리궁디",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_tongdexing",
+      "name": "퉁더싱 핑장루점",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_yuxingji",
+      "name": "위싱지 핑장루점",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_taohuayuan",
+      "name": "타오화위안지 핑장루점",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_jijiao",
+      "name": "지자오가라",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_panyulin",
+      "name": "판위린 탕저우",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_lvyang",
+      "name": "뤼양 훈툰 관첸점",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_starbucks",
+      "name": "스타벅스 스취안제점",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_pingjiang_hotel",
+      "name": "쑤저우 핑장푸 호텔",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_nanyuan",
+      "name": "쑤저우 난위안 빈관",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_park_hyatt",
+      "name": "파크 하얏트 쑤저우",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_indigo",
+      "name": "호텔 인디고 진지호",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_huamao",
+      "name": "화마오 요구르트 핑장루 본점",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_daniang",
+      "name": "다냥냥 탕수이 솽탑시장점",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_starbucks_fenghuang",
+      "name": "스타벅스 펑황제점",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_jinji_fountain",
+      "name": "진지호 음악분수 앞 호숫가",
+      "reason": "해당 장소·지점의 허용 라이선스 사진을 확인하지 못함"
+    },
+    {
+      "id": "suzhou_xihua_hanfu",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용.",
+      "name": "시화 한푸·치파오 체험"
+    },
+    {
+      "id": "suzhou_pipayu_pingtan",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용.",
+      "name": "비파어 평탄 찻집 북관"
+    },
+    {
+      "id": "suzhou_songhelou_guanqian",
+      "name": "송학루 관첸제점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_zhuhongxing_guanqian",
+      "name": "주훙싱 관첸제점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_guanzhenxing_guanqian",
+      "name": "관전싱 면관 관첸제점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_deyuelou_guanqian",
+      "name": "더웨러우 관첸제점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_huangtianyuan_guanqian",
+      "name": "황톈위안 관첸제점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_yaba_shengjian_lindun",
+      "name": "야바 생젠 린둔루점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_xinjufeng_guanqian",
+      "name": "신쥐펑 관첸제점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_fangheyuan_guanqian",
+      "name": "라오쑤저우 팡허위안 관첸제점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_caizhizhai_guanqian",
+      "name": "차이즈자이 관첸제점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_blossom_tanhuafu",
+      "name": "화젠탕 탄화푸 쑤저우",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_atour_s_guanqian",
+      "name": "야둬 S 호텔 관첸제 핑장루점",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_intercontinental",
+      "name": "인터컨티넨탈 쑤저우",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_w",
+      "name": "W 쑤저우",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    },
+    {
+      "id": "suzhou_shangrila",
+      "name": "샹그릴라 쑤저우",
+      "reason": "사용 가능한 무료 사진 미확보. 기존 카테고리 기본 일러스트 사용."
+    }
+  ],
+  "missing_route_images": []
+}

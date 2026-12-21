@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "cities": [
+    {
+      "id": "shanghai",
+      "name_ko": "상하이",
+      "name_zh": "上海",
+      "enabled": true,
+      "sort_order": 0,
+      "map_center": [
+        121.487164,
+        31.238856
+      ],
+      "map_zoom": 13,
+      "coordinate_system": "GCJ-02",
+      "weather_adcode": "310000",
+      "feeds": {
+        "places": "https://hao-pick-data.vercel.app/places.json",
+        "magazines": "https://hao-pick-data.vercel.app/magazines.json",
+        "shorts": "https://hao-pick-data.vercel.app/shorts.json"
+      },
+      "base_locations": [
+        {
+          "id": "waitan",
+          "name": "와이탄",
+          "lng": 121.487164,
+          "lat": 31.238856
+        },
+        {
+          "id": "nanjing_east",
+          "name": "난징동루",
+          "lng": 121.48,
+          "lat": 31.2359
+        },
+        {
+          "id": "xintiandi",
+          "name": "신천지",
+          "lng": 121.475,
+          "lat": 31.219
+        }
+      ],
+      "guide_ids": [
+        "*"
+      ]
+    },
+    {
+      "id": "suzhou",
+      "name_ko": "쑤저우",
+      "name_zh": "苏州",
+      "enabled": true,
+      "sort_order": 1,
+      "map_center": [
+        120.5853,
+        31.2989
+      ],
+      "map_zoom": 13,
+      "coordinate_system": "GCJ-02",
+      "weather_adcode": "320500",
+      "feeds": {
+        "places": "./cities/suzhou/places-v1.json",
+        "magazines": "./cities/suzhou/magazines-v1.json",
+        "shorts": "./cities/suzhou/shorts-v1.json"
+      },
+      "base_locations": [
+        {
+          "id": "suzhou_guanqian",
+          "name": "관첸제",
+          "lng": 120.625637,
+          "lat": 31.310624
+        },
+        {
+          "id": "suzhou_pingjiang",
+          "name": "핑장루",
+          "lng": 120.634556,
+          "lat": 31.313969
+        },
+        {"id": "suzhou_jinji", "name": "금계호", "lng": 120.704824, "lat": 31.310263}
+      ],
+      "guide_ids": [
+        "suzhou_guide_museum",
+        "suzhou_guide_rail",
+        "suzhou_guide_gardens",
+        "suzhou_guide_subway",
+        "suzhou_guide_hotel",
+        "suzhou_guide_souvenir"
+      ],
+      "content_url": "./cities/suzhou/content-v1.json"
+    },
+    {
+      "id": "hangzhou",
+      "name_ko": "항저우",
+      "name_zh": "杭州",
+      "enabled": true,
+      "sort_order": 2,
+      "map_center": [
+        120.164052,
+        30.254642
+      ],
+      "map_zoom": 13,
+      "coordinate_system": "GCJ-02",
+      "weather_adcode": "330100",
+      "feeds": {
+        "places": "./cities/hangzhou/places-v1.json",
+        "magazines": "./cities/hangzhou/magazines-v1.json",
+        "shorts": "./cities/hangzhou/shorts-v1.json"
+      },
+      "base_locations": [
+        {
+          "id": "hangzhou_hubin_longxiang",
+          "name": "서호 동쪽 후빈·룽샹차오",
+          "lng": 120.164052,
+          "lat": 30.254642
+        },
+        {
+          "id": "hangzhou_fengqi_kerry",
+          "name": "펑치루·케리센터",
+          "lng": 120.162887,
+          "lat": 30.263779
+        },
+        {
+          "id": "hangzhou_east_station",
+          "name": "항저우동역 동광장 권역",
+          "lng": 120.2158,
+          "lat": 30.29278
+        }
+      ],
+      "guide_ids": [
+        "hangzhou_guide_rail",
+        "hangzhou_guide_westlake",
+        "hangzhou_guide_lingyin",
+        "hangzhou_guide_outskirts",
+        "hangzhou_guide_canal",
+        "hangzhou_guide_hotel",
+        "hangzhou_guide_subway"
+      ],
+      "content_url": "./cities/hangzhou/content-v1.json"
+    }
+  ]
+}
