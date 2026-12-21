@@ -1,0 +1,115 @@
+{
+  "images": [
+    {
+      "id": "hangzhou_leifeng",
+      "title": "File:West Lake Leifeng Pagoda.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:West_Lake_Leifeng_Pagoda.jpg",
+      "author": "饮冰室客人",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "",
+      "files": [
+        "./images/places/hangzhou_leifeng.webp"
+      ],
+      "used_by": [
+        "hangzhou_leifeng:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 750,
+      "sha256": "7e3eefdc218d4a6f6a28b6bcf93b51411423d3ed57a77c8af41337806659819e",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/West_Lake_Leifeng_Pagoda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-14"
+    },
+    {
+      "id": "hangzhou_lingyin",
+      "title": "File:Lingyin Temple, Hangzhou 20161003.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lingyin_Temple,_Hangzhou_20161003.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "",
+      "files": [
+        "./images/places/hangzhou_lingyin.webp"
+      ],
+      "used_by": [
+        "hangzhou_lingyin:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 625,
+      "sha256": "e8635ab23a6e2a8ccf7d9cd631c0bf16134d80ee1abf6ba504ef04f09aae6c5e",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Lingyin_Temple%2C_Hangzhou_20161003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-14"
+    },
+    {
+      "id": "hangzhou_xixi",
+      "title": "File:Xixi Wetland Park, Hangzhou, China.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xixi_Wetland_Park,_Hangzhou,_China.jpg",
+      "author": "Yoshi Canopus",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "",
+      "files": [
+        "./images/places/hangzhou_xixi.webp"
+      ],
+      "used_by": [
+        "hangzhou_xixi:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 668,
+      "sha256": "553772c7083ba84206f2f37350697cee4de12f1d96d77b203ef97a85b26d8706",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Xixi_Wetland_Park%2C_Hangzhou%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY-SA 3.0",
+      "downloaded_on": "2026-11-14"
+    },
+    {
+      "id": "hangzhou_liangzhu",
+      "title": "File:Archaeological Ruins of Liangzhu City (53697125491).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Archaeological_Ruins_of_Liangzhu_City_(53697125491).jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "",
+      "files": [
+        "./images/places/hangzhou_liangzhu.webp"
+      ],
+      "used_by": [
+        "hangzhou_liangzhu:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 665,
+      "sha256": "0b5d2e8367e5574051d4d222e03cb822bb414e2832567682d2ff7f04dbd3ec1e",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Archaeological_Ruins_of_Liangzhu_City_%2853697125491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY 2.0",
+      "downloaded_on": "2026-11-14"
+    },
+    {
+      "id": "hangzhou_tea_shuangfeng",
+      "title": "File:中国茶叶博物馆双峰馆区, 2022-05-01 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8F%8C%E5%B3%B0%E9%A6%86%E5%8C%BA,_2022-05-01_01.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "",
+      "files": [
+        "./images/places/hangzhou_tea_shuangfeng.webp"
+      ],
+      "used_by": [
+        "hangzhou_tea_shuangfeng:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 667,
+      "sha256": "b438ebf5184bac876f4f7735539b764f7de7fa0adf3b54ebd8f8a62cff041e8c",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8F%8C%E5%B3%B0%E9%A6%86%E5%8C%BA%2C_2022-05-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-11-14"
+    }
+  ],
+  "checked_on": "2026-11-14"
+}

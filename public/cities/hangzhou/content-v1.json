@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "sections": {
+    "home": {
+      "magazineTitle": "항저우 여행 매거진",
+      "magazineIds": [
+        "hangzhou_mag_001",
+        "hangzhou_mag_002",
+        "hangzhou_mag_003",
+        "hangzhou_mag_004",
+        "hangzhou_mag_005",
+        "hangzhou_mag_006"
+      ],
+      "hiddenMagazineIds": []
+    },
+    "extraGuides": [
+      {
+        "id": "hangzhou_guide_rail",
+        "group": "transport",
+        "title": "상하이에서 항저우 가는 법",
+        "description": "쑤저우 → 항저우 기차표와 도착역별 서호 이동",
+        "visible": true,
+        "order": -2,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "출발역과 도착역 이름을 먼저 확인해요.",
+            "url": "",
+            "items": [],
+            "title": "트립닷컴으로 준비하는",
+            "emphasis": "항저우 기차 여행",
+            "icon": "train"
+          },
+          {
+            "type": "section",
+            "text": "쑤저우에서 올 때",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "text",
+            "text": "쑤저우에서 항저우로 갈 때는 杭州东站(항저우동역) 도착부터 찾아보세요. 苏州站(쑤저우역)·苏州北站(쑤저우북역)·苏州园区站(쑤저우위안취역)에서 직행 고속철을 탈 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "callout",
+            "text": "아래 버튼은 쑤저우역 출발이에요. 북역이나 위안취역에서 타려면 출발역을 바꾸세요. 여행 날짜를 고르고 예매한 역 이름을 다시 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "쑤저우역 → 항저우동역 기차표 보기",
+            "url": "https://kr.trip.com/trains/china/list?departureStationName=%EC%91%A4%EC%A0%80%EC%9A%B0&arrivalStationName=%ED%95%AD%EC%A0%80%EC%9A%B0%EB%8F%99&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&curr=KRW&departureStationCode=CN001SZH&arrivalStationCode=CN001HGH&highSpeedOnly=1&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "steps",
+            "text": "",
+            "url": "",
+            "items": [],
+            "title": "예약 전에 차례로 확인해요",
+            "steps": [
+              {
+                "title": "날짜와 역 검색",
+                "description": "트립닷컴에서 여행 날짜와 출발역을 고르세요. 쑤저우에서 오면 쑤저우역 출발을, 上海虹桥(상하이 홍차오역) 출발이면 杭州东(항저우동역) 도착을 먼저 비교해요."
+              },
+              {
+                "title": "열차와 조건 비교",
+                "description": "출발·도착 시간, 좌석, 운임과 수수료, 변경·취소 조건을 확인해요. 돌아갈 열차도 함께 살펴봐요."
+              },
+              {
+                "title": "여권 정보와 발권 확인",
+                "description": "여권 원본의 영문 이름과 번호를 정확히 입력해요. 결제 뒤에는 예약 신청만 된 것인지 실제 발권 완료인지 주문에서 확인해요."
+              },
+              {
+                "title": "역에서 여유 있게 이동",
+                "description": "예약에 쓴 여권 원본을 지참해요. 자동 확인이 되지 않으면 직원에게 안내받고, 발권·신원 확인 오류는 트립닷컴 고객지원에 문의해요."
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "text": "도착역에서 서호 동쪽 湖滨(후빈)까지",
+            "url": "",
+            "items": [],
+            "icon": "station"
+          },
+          {
+            "type": "list",
+            "text": "쑤저우 항저우 가는 기차 · 항저우동역 · 항저우역 · 항저우서역",
+            "url": "",
+            "items": [
+              "杭州东(항저우동역)에 내리면 火车东站(훠처둥잔)에서 1호선 湘湖(샹후) 방면을 타요.",
+              "杭州(항저우역)에 내리면 城站(청잔)에서 1호선 萧山国际机场(샤오산국제공항) 방면을 타요.",
+              "杭州西(항저우서역)에 내리면 火车西站(훠처시잔)에서 19호선을 타고 西湖文化广场(시후문화광장)에서 1호선 샹후 방면으로 갈아타요."
+            ]
+          },
+          {
+            "type": "text",
+            "text": "세 경로 모두 龙翔桥(룽샹차오)에서 내려 서호 후빈공원까지 걸어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_east_railway_station",
+              "hangzhou_railway_station",
+              "hangzhou_west_railway_station"
+            ]
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "transit",
+            "text": "항저우동역에서 서호 동쪽으로",
+            "title": "항저우동역에서 지하철 1호선 타기",
+            "url": "",
+            "items": [],
+            "stops": [
+              {
+                "title": "훠처둥잔",
+                "subtitle": "火车东站(훠처둥잔)",
+                "icon": "station"
+              },
+              {
+                "title": "룽샹차오",
+                "subtitle": "龙翔桥(룽샹차오)",
+                "icon": "station"
+              }
+            ],
+            "notes": [
+              "지하철 1호선으로 이동한 뒤 서호 후빈공원까지 걸어요. 당일 출구와 보행 경로를 확인해요."
+            ]
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_hubin"
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "매진이면 다른 열차나 날짜를 비교해요. 역을 바꿀 때는 시내 이동과 귀환 여유도 다시 계산해요. 시간·요금은 2026년 11월 기준, 방문·예약 전 다시 확인.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "홍차오역에서 올 때는 아래 두 도착역을 비교해요. 여행 날짜는 트립닷컴에서 고르고 출발역·도착역을 다시 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "홍차오역 → 항저우동역 열차 찾기",
+            "url": "https://kr.trip.com/trains/tt-common/ttlist?departurecitycode=CN001AOH&arrivalcitycode=CN001HGH&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "홍차오역 → 항저우서역 열차 찾기",
+            "url": "https://kr.trip.com/trains/tt-common/ttlist?departurecitycode=CN001AOH&arrivalcitycode=CN001HVU&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "hangzhou_guide_westlake",
+        "group": "transport",
+        "title": "서호에서 덜 걷고 이동하기",
+        "description": "호수 한 바퀴 대신 구역을 골라요",
+        "visible": true,
+        "order": 2,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "동·북·남·서안을 하루에 전부 걷지 않아도 좋아요.",
+            "url": "",
+            "items": [],
+            "title": "오늘은 한 구역만",
+            "emphasis": "짧게 걷고 쉬어 가요",
+            "icon": "garden"
+          },
+          {
+            "type": "list",
+            "text": "",
+            "url": "",
+            "items": [
+              "동쪽: 후빈공원과 식사·쇼핑을 연결해요.",
+              "북쪽: 단교와 백제를 걷고 체력에 맞춰 되돌아와요.",
+              "남쪽: 뇌봉탑은 다른 구역에서 버스·택시 이동을 고려해요.",
+              "서쪽: 차 박물관·차밭은 별도 일정으로 잡고 귀환 교통을 확인해요."
+            ]
+          },
+          {
+            "type": "steps",
+            "text": "",
+            "url": "",
+            "items": [],
+            "title": "이동 수단 고르기",
+            "steps": [
+              {
+                "title": "지하철과 짧은 도보",
+                "description": "외곽 지하철역에서 접근한 뒤 필요한 구간만 걸어요. 호수 가장자리까지 지하철로 간다고 생각하지 않아요."
+              },
+              {
+                "title": "버스·택시",
+                "description": "주말과 행사에는 통제가 있을 수 있어요. 택시가 목적지 바로 앞까지 들어가지 못할 수 있으니 승하차 위치를 확인해요."
+              },
+              {
+                "title": "배를 탈 때",
+                "description": "승선·하선 부두, 왕복 여부, 표에 포함된 구역을 확인해요. 운항·마지막 배와 기상 중단은 당일 안내를 따르세요."
+              }
+            ]
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_hubin",
+              "hangzhou_duanqiao",
+              "hangzhou_baidi",
+              "hangzhou_leifeng"
+            ]
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "callout",
+            "text": "비·폭염·피로가 있으면 백제나 뇌봉탑을 줄여요. 교통·배편의 시간과 요금은 2026년 11월 기준, 방문·예약 전 다시 확인.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "서호 유람선의 승선 부두와 포함된 섬·이용 구역은 예약할 상품에서 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "서호 유람선 승선권 보기",
+            "url": "https://kr.trip.com/travel-guide/attraction/hangzhou/west-lake-cruise-boats-13253197?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "hangzhou_guide_lingyin",
+        "group": "transport",
+        "title": "영은사·비래봉 예약 먼저 하기",
+        "description": "예약 성공을 확인하고 출발해요",
+        "visible": true,
+        "order": 3,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "무료 안내와 예약 없이 입장은 다른 뜻이에요.",
+            "url": "",
+            "items": [],
+            "title": "영은사와 비래봉은",
+            "emphasis": "예약부터 확인",
+            "icon": "ticket"
+          },
+          {
+            "type": "steps",
+            "text": "",
+            "url": "",
+            "items": [],
+            "title": "확인된 범위에서 준비해요",
+            "steps": [
+              {
+                "title": "공식 미니프로그램 찾기",
+                "description": "위챗에서 杭州灵隐飞来峰(항저우 영은 비래봉)을 찾아 최신 방문 공지를 확인해요."
+              },
+              {
+                "title": "방문 날짜와 실명 예약 확인",
+                "description": "예약 가능한 날짜와 실명 정보를 확인해요. 예약 성공 화면을 확인하기 전에는 입장이 확정된 것으로 생각하지 않아요."
+              },
+              {
+                "title": "변경·취소와 입장 조건 확인",
+                "description": "일정이 바뀌면 공식 안내의 변경·취소 기한을 확인해요. 현장 등록으로 해결할 수 있다고 가정하지 않아요."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "외국 여권으로 예약하면 인증 화면이 다를 수 있어요. 진행이 안 되면 미니프로그램 고객센터에 문의하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_lingyin",
+              "hangzhou_feilai"
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "매진이면 서호 산책으로 바꿔요. 법희사에는 영은사의 정책을 그대로 적용하지 않아요. 예약 규정은 2026년 11월 기준, 방문·예약 전 다시 확인.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "hangzhou_guide_outskirts",
+        "group": "transport",
+        "title": "휴관·예약을 확인하고 근교 고르기",
+        "description": "박물관과 근교를 하루에 몰아넣지 않아요",
+        "visible": true,
+        "order": 4,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "멀리 가는 날은 한 구역을 충분히 즐겨요.",
+            "url": "",
+            "items": [],
+            "title": "휴관과 예약부터",
+            "emphasis": "근교는 따로 고르기",
+            "icon": "museum"
+          },
+          {
+            "type": "list",
+            "text": "",
+            "url": "",
+            "items": [
+              "중국차엽박물관: 쌍봉관과 용정관 중 한 곳을 선택해요. 09:00–16:30, 화요일 휴관. 2026년 11월 기준, 방문·예약 전 다시 확인.",
+              "저장성박물관 고산관: 부분 휴관으로 추천하지 않아요. 비 오는 날 대체 코스에도 넣지 않아요.",
+              "량주 유적지 공원과 량주박물원은 위치가 다른 곳이에요. 공원 예약·입구와 이용 구역을 따로 확인해요.",
+              "서계습지는 출입구·이용 구역·배편을 함께 확인해요. 비나 기상 악화 시 운항 여부를 확인해요.",
+              "첸다오후는 항저우 시내 하루 코스에 추가하지 말고 별도 여행으로 잡아요. 역에서 선착장까지 이동도 필요해요."
+            ]
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_tea_shuangfeng",
+              "hangzhou_tea_longjing",
+              "hangzhou_liangzhu",
+              "hangzhou_xixi",
+              "hangzhou_qiandao"
+            ]
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "callout",
+            "text": "지도에 나온다고 문을 연 건 아니에요. 공식 공지에서 개방 여부를 확인하고, 확실하지 않으면 시내 코스로 바꿔요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "항저우 시내 픽업·샌딩 포함, 가이드 불포함 상품이에요. 기사와는 번역 앱으로 소통해요. 차 따기·시음은 B 패키지 기준이며, 예약할 때 포함 내용과 최소 인원을 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "용정차 차밭 체험 투어 보기",
+            "url": "https://kr.trip.com/things-to-do/detail/115016064/?locale=ko-KR&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21184466",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "hangzhou_guide_canal",
+        "group": "transport",
+        "title": "톈무리·대운하 이동과 마지막 귀환",
+        "description": "두 구역 이동과 열차 시간을 함께 챙겨요",
+        "visible": true,
+        "order": 5,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "가게와 서점마다 운영시간이 달라요.",
+            "url": "",
+            "items": [],
+            "title": "톈무리에서 대운하로",
+            "emphasis": "귀환 여유를 남겨요",
+            "icon": "train"
+          },
+          {
+            "type": "steps",
+            "text": "",
+            "url": "",
+            "items": [],
+            "title": "이동 순서",
+            "steps": [
+              {
+                "title": "오전은 톈무리",
+                "description": "츠타야 서점과 건축을 둘러보고 CHIMIDO에서 점심을 먹어요. 각각의 영업과 대기 상황을 확인해요."
+              },
+              {
+                "title": "대운하로 이동",
+                "description": "차량 이동은 35~60분 정도 여유를 두고 당일 교통 상황을 다시 확인해요."
+              },
+              {
+                "title": "골목과 공원 중 체력에 맞게",
+                "description": "샤오허즈가에서 샤오허공원을 거쳐 차오시와 궁천차오로 이어가요. 비·피로·차량 호출 실패 시 공원이나 다리 한 곳을 생략해요."
+              },
+              {
+                "title": "돌아갈 역 확인",
+                "description": "트립닷컴 주문에서 귀환 열차와 출발역을 다시 확인해요. 열차 출발 60–90분 전에 역에 도착할 수 있도록 당일 교통 상황과 역 혼잡도에 맞춰 출발 시간을 정해요."
+              }
+            ]
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_tianmuli",
+              "hangzhou_tsutaya",
+              "hangzhou_chimido",
+              "hangzhou_xiaohe_street",
+              "hangzhou_xiaohe_park",
+              "hangzhou_qiaoxi",
+              "hangzhou_gongchen"
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "야간 조명 운영 시간과 막차는 당일 확인하세요. 상점·교통 시간은 2026년 11월 기준, 방문·예약 전 다시 확인. 귀환 열차가 빠르면 저녁 산책을 줄여요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "귀환 날짜는 트립닷컴에서 골라요. 항저우동역 출발·홍차오역 도착인지 다시 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "항저우동역 → 홍차오역 열차 찾기",
+            "url": "https://kr.trip.com/trains/tt-common/ttlist?departurecitycode=CN001HGH&arrivalcitycode=CN001AOH&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "hangzhou_guide_hotel",
+        "group": "payment",
+        "title": "항저우 숙소 지역",
+        "description": "후빈·룽샹차오, 펑치루·케리센터, 항저우동역 중 내 동선에 맞추기",
+        "visible": true,
+        "order": 6,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "후빈·룽샹차오, 펑치루·케리센터, 항저우동역 중 여행 동선에 맞춰 골라요.",
+            "url": "",
+            "items": [],
+            "emphasis": "항저우 숙소 지역",
+            "icon": "hotel"
+          },
+          {
+            "type": "section",
+            "text": "湖滨(후빈)·龙翔桥(룽샹차오) 권역",
+            "url": "",
+            "items": [],
+            "icon": "hotel"
+          },
+          {
+            "type": "text",
+            "text": "첫 항저우 여행이나 서호 중심의 하루 일정에 좋아요. 호수 산책·식사·쇼핑을 한 동선에 묶기 쉬워요. 주말에는 사람이 많고, 호수 전망과 숙박 요금은 호텔·객실마다 달라요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "후빈·룽샹차오 주변 호텔 보기",
+            "url": "https://kr.trip.com/hotels/list?city=17&cityName=%E6%9D%AD%E5%B7%9E&domestic=true&provinceId=16&countryId=1&searchType=MT&searchWord=%E9%BE%8D%E7%BF%94%E6%A9%8B%E5%9C%B0%E9%90%B5%E7%AB%99&searchCoordinate=BAIDU_30.260523_120.170581GAODE_30.254762_120.1640066GOOGLE_30.254762_120.1640066NORMAL_30.254762_120.1640066&crn=1&adult=2&children=0&ages=&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_grand_hyatt"
+            ]
+          },
+          {
+            "type": "section",
+            "text": "凤起路(펑치루)·嘉里中心(케리센터) 권역",
+            "url": "",
+            "items": [],
+            "icon": "hotel"
+          },
+          {
+            "type": "text",
+            "text": "서호와 시내를 함께 둘러보고 싶을 때 좋아요. 서호 북동쪽과 상권 접근을 균형 있게 잡을 수 있어요. 우린광장 바로 앞인 권역은 아니므로, 숙소에서 실제로 갈 장소까지의 이동 경로를 비교하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "펑치루·케리센터 주변 호텔 보기",
+            "url": "https://kr.trip.com/hotels/hangzhou-hangzhou-kerry-center/hotels-c17m24341239/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_shangrila"
+            ]
+          },
+          {
+            "type": "section",
+            "text": "杭州东站(항저우동역) 동광장 권역",
+            "url": "",
+            "items": [],
+            "icon": "hotel"
+          },
+          {
+            "type": "text",
+            "text": "늦게 도착하거나 이른 열차를 타는 여행, 짧게 머무는 일정에 좋아요. 역 이용을 우선하기 편하지만 서호·대운하 관광에는 별도 이동이 필요해요. 역 주변 호텔도 출입구와 숙소 위치에 따라 걷는 거리가 달라지므로 실제 경로를 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "link",
+            "text": "항저우동역 주변 호텔 보기",
+            "url": "https://kr.trip.com/hotels/hangzhou-hangzhou-east-railway-station/hotels-c17r1339698/?curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_holiday_inn_east"
+            ]
+          },
+          {
+            "type": "section",
+            "text": "예약 전 확인",
+            "url": "",
+            "items": [],
+            "icon": "hotel"
+          },
+          {
+            "type": "callout",
+            "text": "호텔 카드는 권역별 위치를 비교하는 예시예요. 가격·전망·예약 가능 여부를 보장하지 않아요. 여행 날짜를 넣고 숙소의 정확한 이름·주소, 여권 체크인, 취소 조건, 조식·객실 조건을 예약처와 숙소에서 확인하세요.",
+            "url": "",
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "hangzhou_guide_subway",
+        "group": "transport",
+        "title": "항저우 지하철",
+        "description": "짐 검사부터 알리페이 QR 탑승까지",
+        "visible": true,
+        "order": 1,
+        "blocks": [
+          {
+            "type": "hero",
+            "text": "안전검사부터 QR 탑승까지 꼭 필요한 것만 정리했어요.",
+            "url": "",
+            "items": [],
+            "title": "항저우 지하철,",
+            "emphasis": "핵심만 빠르게",
+            "icon": "train"
+          },
+          {
+            "type": "section",
+            "text": "1. 입장할 때 짐 검사",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "list",
+            "text": "",
+            "url": "",
+            "items": [
+              "개찰구 앞에서 가방을 X-ray로 검사해요.",
+              "음료는 한 모금 마셔보라고 할 수 있어요.",
+              "출퇴근 시간엔 줄이 길어요."
+            ]
+          },
+          {
+            "type": "section",
+            "text": "2. 환승",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "callout",
+            "text": "바닥·천장의 노선 색상 선만 따라가세요. 한자 표지판은 읽지 않아도 돼요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "section",
+            "text": "3. 출구",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "list",
+            "text": "",
+            "url": "",
+            "items": [
+              "나가기 전 역 안 街区图(주변 지도)를 확인하세요.",
+              "고덕지도 도보 안내를 켜면 출구 번호가 나와요."
+            ]
+          },
+          {
+            "type": "section",
+            "text": "4. 알리페이 QR 개찰구",
+            "url": "",
+            "items": [],
+            "icon": "train"
+          },
+          {
+            "type": "text",
+            "text": "알리페이 出行(교통·Transport) 탭에서 항저우 지하철 QR을 켜세요. 한국 신용카드를 연결해 두면 바로 탑승돼요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "steps",
+            "text": "",
+            "url": "",
+            "items": [],
+            "steps": [
+              {
+                "title": "알리페이 앱 켜기",
+                "description": "휴대폰에서 알리페이(Alipay) 앱을 열어주세요."
+              },
+              {
+                "title": "‘교통’ 누르기",
+                "description": "홈 위쪽 메뉴에서 出行(교통·Transport)을 눌러주세요. 왼쪽 위 도시가 ‘항저우 시’인지 확인하세요."
+              },
+              {
+                "title": "地铁(지하철) 탭 누르기",
+                "description": "公交(버스) 화면이 먼저 떠요. 地铁(지하철) 탭으로 바꾸고 도시가 ‘항저우 시’인지 한 번 더 확인하세요."
+              },
+              {
+                "title": "처음 한 번만 활성화",
+                "description": "QR 대신 파란 버튼(Get now)이 보이면 누르고 약관에 동의하세요."
+              },
+              {
+                "title": "QR을 개찰구에 대기",
+                "description": "들어갈 때 한 번, 나갈 때 한 번 같은 QR을 찍으세요. 가게 결제용 QR과는 달라요."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

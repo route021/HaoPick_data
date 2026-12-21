@@ -1,0 +1,339 @@
+[
+  {
+    "id": "hangzhou_mag_001",
+    "city_id": "hangzhou",
+    "title": "#한국인 국룰 항저우 1일",
+    "subtitle": "호수 산책에서 구시가지 저녁까지",
+    "body": "후빈공원에서 단교와 백제를 걷고, 항저우 요리와 뇌봉탑을 만나요. 하방가와 남송 어가로 마무리하되 늦게 도착하면 산책을 줄여요.",
+    "tags": "서호,첫항저우,산책,항저우요리",
+    "place_ids": "hangzhou_hubin,hangzhou_duanqiao,hangzhou_baidi,hangzhou_louwailou,hangzhou_leifeng,hangzhou_hefang,hangzhou_nansong",
+    "thumbnail_url": "/images/cities/hangzhou/magazines/hangzhou_mag_001_thumb_600.webp",
+    "thumbnail_webp": "/images/cities/hangzhou/magazines/hangzhou_mag_001_thumb_600.webp",
+    "cover_image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_001_card.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 1,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "walk",
+        "title": "후빈공원 → 단교 → 백제",
+        "description": "서호 북동쪽에서 호수를 따라 천천히 걸어요. 늦게 도착했거나 비가 오면 백제 산책을 줄이고 다음 식사로 이어가요.",
+        "place_ids": [
+          "hangzhou_hubin",
+          "hangzhou_duanqiao",
+          "hangzhou_baidi"
+        ],
+        "image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_001_card.webp"
+      },
+      {
+        "time_label": "점심",
+        "icon": "food",
+        "title": "로우와이로우에서 항저우 요리",
+        "description": "백제에서 고산 쪽으로 걸어 점심을 먹어요. 대기가 길면 주변 영업 중인 식당을 고르고, 오후 이동 여유를 남겨요.",
+        "place_ids": [
+          "hangzhou_louwailou"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_001_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "camera",
+        "title": "뇌봉탑에서 서호 바라보기",
+        "description": "서호 남쪽까지 버스나 택시로 이동해요. 도로 통제와 입장 마감을 확인하고, 지연되면 하방가로 바로 이동해도 좋아요.",
+        "place_ids": [
+          "hangzhou_leifeng"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_001_afternoon.webp"
+      },
+      {
+        "time_label": "저녁",
+        "icon": "walk",
+        "title": "하방가 → 남송 어가",
+        "description": "구시가지 골목에서 간식과 기념품을 구경해요. 식사는 문 연 곳에서 고르고, 돌아갈 열차에 맞춰 산책을 마무리해요.",
+        "place_ids": [
+          "hangzhou_hefang",
+          "hangzhou_nansong"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_001_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "hangzhou_mag_002",
+    "city_id": "hangzhou",
+    "title": "#현지인 핫플 항저우",
+    "subtitle": "톈무리의 취향에서 대운하 골목까지",
+    "body": "톈무리의 건축과 서점을 둘러보고, 대운하 골목과 공원을 걸어요. 두 구역 사이 이동은 넉넉히 잡고 마지막 귀환 열차도 챙겨요.",
+    "tags": "건축,서점,대운하,골목",
+    "place_ids": "hangzhou_tianmuli,hangzhou_tsutaya,hangzhou_chimido,hangzhou_xiaohe_street,hangzhou_xiaohe_park,hangzhou_qiaoxi,hangzhou_gongchen",
+    "thumbnail_url": "/images/cities/hangzhou/magazines/hangzhou_mag_002_thumb_600.webp",
+    "thumbnail_webp": "/images/cities/hangzhou/magazines/hangzhou_mag_002_thumb_600.webp",
+    "cover_image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_002_card.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 2,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "art",
+        "title": "톈무리 → 츠타야 서점",
+        "description": "건축과 서점을 천천히 둘러보며 취향을 찾아봐요. 단지 개방과 서점 영업은 다를 수 있으니 방문 전에 확인해요.",
+        "place_ids": [
+          "hangzhou_tianmuli",
+          "hangzhou_tsutaya"
+        ],
+        "image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_002_card.webp"
+      },
+      {
+        "time_label": "점심",
+        "icon": "food",
+        "title": "CHIMIDO 농장 레스토랑",
+        "description": "톈무리의 CHIMIDO에서 점심을 즐겨요. 당일 메뉴와 대기를 확인하고, 대운하로 이동하기 전 잠시 쉬어 가요.",
+        "place_ids": [
+          "hangzhou_chimido"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_002_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "walk",
+        "title": "샤오허즈가 → 샤오허공원",
+        "description": "차량 이동 시간을 넉넉히 잡고 운하 골목과 공원을 걸어요. 비가 오거나 피곤하면 공원을 생략하고 가까운 곳에서 쉬어요.",
+        "place_ids": [
+          "hangzhou_xiaohe_street",
+          "hangzhou_xiaohe_park"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_002_afternoon.webp"
+      },
+      {
+        "time_label": "저녁",
+        "icon": "walk",
+        "title": "차오시 → 궁천차오",
+        "description": "역사거리에서 저녁을 먹고 다리 주변을 짧게 걸어요. 조명 운영은 당일 확인하고, 귀환 열차가 빠르면 일찍 출발해요.",
+        "place_ids": [
+          "hangzhou_qiaoxi",
+          "hangzhou_gongchen"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_002_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "hangzhou_mag_003",
+    "city_id": "hangzhou",
+    "title": "커피 대신 용정차 한 잔",
+    "subtitle": "차 박물관과 어차원, 차밭 마을",
+    "body": "차 박물관에서 용정차를 알아보고 어차원에서 두 사람의 차 시간을 즐겨요. 메이자우 산책까지 느긋하게, 박물관은 한 곳만 골라요.",
+    "tags": "용정차,박물관,차밭,휴식",
+    "place_ids": "hangzhou_tea_shuangfeng,hangzhou_royal_tea,hangzhou_meijiawu",
+    "thumbnail_url": "/images/cities/hangzhou/magazines/hangzhou_mag_003_thumb_600.webp",
+    "thumbnail_webp": "/images/cities/hangzhou/magazines/hangzhou_mag_003_thumb_600.webp",
+    "cover_image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_003_card.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 3,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "art",
+        "title": "중국차엽박물관 쌍봉관",
+        "description": "09:00–16:30, 화요일 휴관. 용정관은 쌍봉관과 둘 중 하나만 골라요. 2026년 11월 기준, 방문·예약 전 다시 확인.",
+        "place_ids": [
+          "hangzhou_tea_shuangfeng"
+        ],
+        "image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_003_card.webp"
+      },
+      {
+        "time_label": "점심 무렵",
+        "icon": "coffee",
+        "title": "십팔그루 어차원 · 2인 차 세트",
+        "description": "두 사람이 차를 마시며 쉬어 가요. 2인 차 세트의 구성과 가격은 방문·예약 전 매장에 확인하세요.",
+        "place_ids": [
+          "hangzhou_royal_tea"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_003_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "walk",
+        "title": "메이자우 차밭 마을 산책",
+        "description": "차밭 마을 주변을 짧게 걸으며 쉬어 가요. 사유 차밭에는 들어가지 말고, 비가 오면 산책을 줄여 돌아갈 차편을 확인해요.",
+        "place_ids": [
+          "hangzhou_meijiawu"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_003_afternoon.webp"
+      }
+    ]
+  },
+  {
+    "id": "hangzhou_mag_004",
+    "city_id": "hangzhou",
+    "title": "서호는 반나절이면 좋아",
+    "subtitle": "짧은 산책과 식사, 쇼핑과 커피",
+    "body": "후빈공원에서 호수를 보고 지미관에서 식사한 뒤 쇼핑과 커피로 쉬어 가요. 단교는 체력과 날씨에 따라 선택해 반나절을 채워요.",
+    "tags": "서호,반나절,쇼핑,커피",
+    "place_ids": "hangzhou_hubin,hangzhou_zhiweiguan,hangzhou_in77,hangzhou_starbucks_in77",
+    "thumbnail_url": "/images/cities/hangzhou/magazines/hangzhou_mag_004_thumb_600.webp",
+    "thumbnail_webp": "/images/cities/hangzhou/magazines/hangzhou_mag_004_thumb_600.webp",
+    "cover_image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_004_card.webp",
+    "estimated_time": "반나절",
+    "recommended_time": "오전~오후",
+    "difficulty": "쉬움",
+    "sort_order": 4,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "시작",
+        "icon": "walk",
+        "title": "후빈공원에서 짧은 산책",
+        "description": "호수 동쪽 산책로에서 풍경을 즐겨요. 벤치에서 잠시 쉬어 가고, 서호 한 바퀴를 모두 걷기보다 가까운 구역만 골라봐요.",
+        "place_ids": [
+          "hangzhou_hubin"
+        ],
+        "image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_004_card.webp"
+      },
+      {
+        "time_label": "식사",
+        "icon": "food",
+        "title": "지미관 후빈본점 · 식사 뒤 단교 선택",
+        "description": "후빈본점에서 식사해요. 단교는 시간과 체력이 남을 때만 다녀온 뒤 인77로 이동해요. 매장 대기는 당일 확인해요.",
+        "place_ids": [
+          "hangzhou_zhiweiguan"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_004_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "shopping",
+        "title": "후빈 인77 실내 쇼핑",
+        "description": "식사 뒤에는 인77에서 쇼핑하며 쉬어 가요. 여러 동으로 나뉘어 있으니 목적 매장의 구역을 먼저 확인하고 움직여요.",
+        "place_ids": [
+          "hangzhou_in77"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_004_afternoon.webp"
+      },
+      {
+        "time_label": "마무리",
+        "icon": "coffee",
+        "title": "스타벅스 후빈인타이 C구점",
+        "description": "C구점에서 커피를 마시며 다음 일정을 정리해요. 단교를 추가했다면 남은 시간을 보고 쇼핑이나 휴식을 짧게 조절해요.",
+        "place_ids": [
+          "hangzhou_starbucks_in77"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_004_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "hangzhou_mag_005",
+    "city_id": "hangzhou",
+    "title": "소원 하나 빌고 올게",
+    "subtitle": "법희사 참배와 톈주루 산책",
+    "body": "법희사에서 소원을 빌고 톈주루에서 느긋한 반나절을 보내요. 영은사와 비래봉을 택한다면 먼저 예약하고 일정을 바꿔요.",
+    "tags": "사찰,산책,휴식,반나절",
+    "place_ids": "hangzhou_faxi",
+    "thumbnail_url": "/images/cities/hangzhou/magazines/hangzhou_mag_005_thumb_600.webp",
+    "thumbnail_webp": "/images/cities/hangzhou/magazines/hangzhou_mag_005_thumb_600.webp",
+    "cover_image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_005_card.webp",
+    "estimated_time": "반나절",
+    "recommended_time": "오전~오후",
+    "difficulty": "쉬움",
+    "sort_order": 5,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "garden",
+        "title": "법희사에서 조용한 시간",
+        "description": "법희사의 당일 입장 조건을 먼저 확인해요. 영은사와 비래봉으로 바꾸려면 예약이 필요하니 두 코스를 한꺼번에 넣지 않아요.",
+        "place_ids": [
+          "hangzhou_faxi"
+        ],
+        "image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_005_card.webp"
+      },
+      {
+        "time_label": "산책",
+        "icon": "walk",
+        "title": "톈주루 짧은 산책",
+        "description": "법희사 참배를 마치고 天竺路(톈주루)를 따라 천천히 걸어요. 비가 오거나 피곤하면 산책은 짧게 마쳐도 좋아요.",
+        "place_ids": [],
+        "image_url": "/images/routes/hangzhou_mag_005_afternoon.webp"
+      },
+      {
+        "time_label": "휴식",
+        "icon": "coffee",
+        "title": "톈주루 주변 자유 휴식",
+        "description": "톈주루를 조금 더 걷거나 근처 찻집이나 카페에서 쉬어 가요. 돌아갈 차편을 미리 확인해 두면 한결 여유로워요.",
+        "place_ids": [],
+        "image_url": "/images/routes/hangzhou_mag_005_evening.webp"
+      }
+    ]
+  },
+  {
+    "id": "hangzhou_mag_006",
+    "city_id": "hangzhou",
+    "title": "비 오는 항저우도 좋아",
+    "subtitle": "서점과 점심, 실내 쇼핑과 따뜻한 저녁",
+    "body": "츠타야에서 책을 보고 CHIMIDO에서 점심을 즐겨요. 후빈 인77로 옮겨 쇼핑한 뒤 지미관 저녁과 커피로 비 오는 하루를 마쳐요.",
+    "tags": "비오는날,서점,쇼핑,식사",
+    "place_ids": "hangzhou_tsutaya,hangzhou_chimido,hangzhou_in77,hangzhou_zhiweiguan,hangzhou_starbucks_in77",
+    "thumbnail_url": "/images/cities/hangzhou/magazines/hangzhou_mag_006_thumb_600.webp",
+    "thumbnail_webp": "/images/cities/hangzhou/magazines/hangzhou_mag_006_thumb_600.webp",
+    "cover_image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_006_card.webp",
+    "estimated_time": "1일",
+    "recommended_time": "오전~저녁",
+    "difficulty": "보통",
+    "sort_order": 6,
+    "status": "active",
+    "route_sections": [
+      {
+        "time_label": "오전",
+        "icon": "art",
+        "title": "츠타야 서점 톈무리점",
+        "description": "비 오는 날에는 서점에서 천천히 책과 소품을 구경해요. 당일 영업을 확인하고, 단지 안에서도 젖은 바닥을 조심해요.",
+        "place_ids": [
+          "hangzhou_tsutaya"
+        ],
+        "image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_006_card.webp"
+      },
+      {
+        "time_label": "점심",
+        "icon": "food",
+        "title": "CHIMIDO에서 점심",
+        "description": "같은 톈무리 구역에서 점심을 먹고 잠시 쉬어요. 대기가 길면 일정을 줄이고, 후빈으로 이동할 때 우천 정체를 고려해요.",
+        "place_ids": [
+          "hangzhou_chimido"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_006_lunch.webp"
+      },
+      {
+        "time_label": "오후",
+        "icon": "shopping",
+        "title": "후빈 인77 실내 쇼핑",
+        "description": "실내 쇼핑으로 오후를 보내요. 건물 사이 이동에는 비를 맞을 수 있어 우산을 챙기고, 고산관은 대안에 넣지 않아요.",
+        "place_ids": [
+          "hangzhou_in77"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_006_afternoon.webp"
+      },
+      {
+        "time_label": "저녁",
+        "icon": "food",
+        "title": "지미관 후빈본점 → 스타벅스 C구점",
+        "description": "후빈본점에서 저녁을 먹고 C구점에서 따뜻한 커피로 마무리해요. 건물 간 이동과 귀환 시간을 보고 카페는 생략해도 좋아요.",
+        "place_ids": [
+          "hangzhou_zhiweiguan",
+          "hangzhou_starbucks_in77"
+        ],
+        "image_url": "/images/routes/hangzhou_mag_006_evening.webp"
+      }
+    ]
+  }
+]
