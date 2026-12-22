@@ -4,9 +4,9 @@
     "city_id": "hangzhou",
     "title": "#한국인 국룰 항저우 1일",
     "subtitle": "호수 산책에서 구시가지 저녁까지",
-    "body": "후빈공원에서 단교와 백제를 걷고, 항저우 요리와 뇌봉탑을 만나요. 하방가와 남송 어가로 마무리하되 늦게 도착하면 산책을 줄여요.",
+    "body": "후빈공원에서 단교와 백제를 걷고, 녹차식당에서 점심을 먹어요. 하방가와 남송 어가로 마무리하되 늦게 도착하면 산책을 줄여요.",
     "tags": "서호,첫항저우,산책,항저우요리",
-    "place_ids": "hangzhou_hubin,hangzhou_duanqiao,hangzhou_baidi,hangzhou_louwailou,hangzhou_leifeng,hangzhou_hefang,hangzhou_nansong",
+    "place_ids": "hangzhou_hubin,hangzhou_duanqiao,hangzhou_baidi,hangzhou_lvcha_longjing,hangzhou_hefang,hangzhou_nansong",
     "thumbnail_url": "/images/cities/hangzhou/magazines/hangzhou_mag_001_thumb_600.webp",
     "thumbnail_webp": "/images/cities/hangzhou/magazines/hangzhou_mag_001_thumb_600.webp",
     "cover_image_url": "/images/cities/hangzhou/magazines/hangzhou_mag_001_card.webp",
@@ -31,30 +31,29 @@
       {
         "time_label": "점심",
         "icon": "food",
-        "title": "로우와이로우에서 항저우 요리",
-        "description": "백제에서 고산 쪽으로 걸어 점심을 먹어요. 대기가 길면 주변 영업 중인 식당을 고르고, 오후 이동 여유를 남겨요.",
+        "title": "서호 구경 후 녹차식당 본점",
+        "description": "서호를 둘러본 뒤 택시로 녹차식당 본점으로 이동해요. 인기 식당이라 대기가 길 수 있어 예약을 추천해요.",
         "place_ids": [
-          "hangzhou_louwailou"
+          "hangzhou_lvcha_longjing"
         ],
         "image_url": "/images/routes/hangzhou_mag_001_lunch.webp"
       },
       {
         "time_label": "오후",
-        "icon": "camera",
-        "title": "뇌봉탑에서 서호 바라보기",
-        "description": "서호 남쪽까지 버스나 택시로 이동해요. 도로 통제와 입장 마감을 확인하고, 지연되면 하방가로 바로 이동해도 좋아요.",
+        "icon": "walk",
+        "title": "하방가 구경",
+        "description": "택시로 구시가지로 이동해 골목에서 간식과 기념품을 구경해요.",
         "place_ids": [
-          "hangzhou_leifeng"
+          "hangzhou_hefang"
         ],
         "image_url": "/images/routes/hangzhou_mag_001_afternoon.webp"
       },
       {
         "time_label": "저녁",
         "icon": "walk",
-        "title": "하방가 → 남송 어가",
-        "description": "구시가지 골목에서 간식과 기념품을 구경해요. 식사는 문 연 곳에서 고르고, 돌아갈 열차에 맞춰 산책을 마무리해요.",
+        "title": "남송 어가 산책",
+        "description": "하방가에서 이어 걸어요. 만약 열차를 예약해뒀다면 열차 시간에 맞춰 마무리해요.",
         "place_ids": [
-          "hangzhou_hefang",
           "hangzhou_nansong"
         ],
         "image_url": "/images/routes/hangzhou_mag_001_evening.webp"
@@ -144,7 +143,7 @@
         "time_label": "오전",
         "icon": "art",
         "title": "중국차엽박물관 쌍봉관",
-        "description": "09:00–16:30, 화요일 휴관. 용정관은 쌍봉관과 둘 중 하나만 골라요. 2026년 11월 기준, 방문·예약 전 다시 확인.",
+        "description": "09:00–16:30, 화요일 휴관. 용정관은 쌍봉관과 둘 중 하나만 골라요. 방문·예약 전 다시 확인.",
         "place_ids": [
           "hangzhou_tea_shuangfeng"
         ],

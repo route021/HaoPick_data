@@ -109,7 +109,95 @@
       "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8F%8C%E5%B3%B0%E9%A6%86%E5%8C%BA%2C_2022-05-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "derivative_license": "CC BY-SA 4.0",
       "downloaded_on": "2026-11-14"
+    },
+    {
+      "id": "hangzhou_gongchen",
+      "title": "File:Gongchen Bridge 02 2013-07.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gongchen_Bridge_02_2013-07.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "",
+      "files": [
+        "./images/places/hangzhou_gongchen.webp"
+      ],
+      "used_by": [
+        "hangzhou_gongchen:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 750,
+      "sha256": "6feb8d2a7ee6163dac1954f885b9b5d7e9c0b7fde2fa68ebf0486d144d580b7b",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gongchen_Bridge_02_2013-07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY-SA 3.0",
+      "downloaded_on": "2026-12-22"
+    },
+    {
+      "id": "hangzhou_feilai",
+      "title": "File:Feilai Peak 飛來峰 - panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feilai_Peak_飛來峰_-_panoramio.jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "lienyuan lee",
+      "files": [
+        "./images/places/hangzhou_feilai.webp"
+      ],
+      "used_by": [
+        "hangzhou_feilai:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 734,
+      "sha256": "f204a5ec984df6351483e9235d4c610b31eaa34da74662d7f9c164a31a8cf060",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Feilai_Peak_%E9%A3%9B%E4%BE%86%E5%B3%B0_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY 3.0",
+      "downloaded_on": "2026-12-22"
+    },
+    {
+      "id": "hangzhou_tea_longjing",
+      "title": "File:China National Tea Museum 4.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Tea_Museum_4.jpg",
+      "author": "Fredlyfish4",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "",
+      "files": [
+        "./images/places/hangzhou_tea_longjing.webp"
+      ],
+      "used_by": [
+        "hangzhou_tea_longjing:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 750,
+      "sha256": "0cb1b5667b3042165f713ae55f7c249927a3f9b2d920ba06833cfc03db50d3ac",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/China_National_Tea_Museum_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-12-22"
+    },
+    {
+      "id": "hangzhou_east_railway_station",
+      "title": "File:Hangzhou East railway station interior.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hangzhou_East_railway_station_interior.jpg",
+      "author": "Staeiou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "",
+      "files": [
+        "./images/places/hangzhou_east_railway_station.webp"
+      ],
+      "used_by": [
+        "hangzhou_east_railway_station:thumbnail_url"
+      ],
+      "width": 1000,
+      "height": 750,
+      "sha256": "caf9dab17285c2c1943d8dc5dd9c1c131d44bbcee6d701b5e2f3df76c9aa5f35",
+      "changes": "긴 변 최대 1000px 축소, WebP 품질 78 재압축",
+      "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hangzhou_East_railway_station_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "derivative_license": "CC BY-SA 4.0",
+      "downloaded_on": "2026-12-22"
     }
   ],
-  "checked_on": "2026-11-14"
+  "checked_on": "2026-12-22"
 }
