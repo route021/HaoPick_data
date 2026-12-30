@@ -18,7 +18,7 @@
         "id": "hangzhou_guide_rail",
         "group": "transport",
         "title": "상하이에서 항저우 가는 법",
-        "description": "쑤저우 → 항저우 기차표와 도착역별 서호 이동",
+        "description": "상하이·쑤저우 → 항저우 기차표와 도착역별 서호 이동",
         "visible": true,
         "order": -2,
         "blocks": [
