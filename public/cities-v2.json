@@ -107,19 +107,19 @@
       "base_locations": [
         {
           "id": "hangzhou_hubin_longxiang",
-          "name": "서호 동쪽 후빈·룽샹차오",
+          "name": "서호 동쪽",
           "lng": 120.164052,
           "lat": 30.254642
         },
         {
           "id": "hangzhou_fengqi_kerry",
-          "name": "펑치루·케리센터",
+          "name": "펑치루역",
           "lng": 120.162887,
           "lat": 30.263779
         },
         {
           "id": "hangzhou_east_station",
-          "name": "항저우동역 동광장 권역",
+          "name": "항저우동역",
           "lng": 120.2158,
           "lat": 30.29278
         }

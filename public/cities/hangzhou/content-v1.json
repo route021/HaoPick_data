@@ -23,17 +23,253 @@
         "order": -2,
         "blocks": [
           {
-            "type": "hero",
-            "text": "출발역과 도착역 이름을 먼저 확인해요.",
+            "type": "transit",
+            "layout": "summary",
+            "text": "추천 경로",
+            "title": "고속철로 약 1시간",
             "url": "",
             "items": [],
-            "title": "트립닷컴으로 준비하는",
-            "emphasis": "항저우 기차 여행",
-            "icon": "train"
+            "stops": [
+              {
+                "title": "홍차오역",
+                "subtitle": "상하이",
+                "icon": "train"
+              },
+              {
+                "title": "항저우동역",
+                "subtitle": "지하철 1호선",
+                "icon": "station"
+              },
+              {
+                "title": "서호",
+                "subtitle": "룽샹차오 하차",
+                "icon": "station"
+              }
+            ]
+          },
+          {
+            "type": "link",
+            "text": "홍차오역 → 항저우동역 열차 보기",
+            "url": "https://kr.trip.com/trains/tt-common/ttlist?departurecitycode=CN001AOH&arrivalcitycode=CN001HGH&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": [],
+            "layout": "booking"
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": [],
+            "layout": "booking"
+          },
+          {
+            "type": "link",
+            "text": "홍차오역 → 항저우서역 열차 보기",
+            "url": "https://kr.trip.com/trains/tt-common/ttlist?departurecitycode=CN001AOH&arrivalcitycode=CN001HVU&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
+            "items": [],
+            "layout": "booking"
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": [],
+            "layout": "booking"
           },
           {
             "type": "section",
-            "text": "쑤저우에서 올 때",
+            "text": "내리는 역에서 서호까지",
+            "url": "",
+            "items": [],
+            "icon": "station"
+          },
+          {
+            "type": "transit",
+            "routeLabel": "동역",
+            "title": "杭州东(항저우동역)",
+            "text": "쑤저우 항저우 가는 기차 · 항저우동역 · 항저우역 · 항저우서역",
+            "url": "",
+            "items": [],
+            "stops": [
+              {
+                "title": "火车东站(훠처둥잔)",
+                "subtitle": "1호선 · 湘湖(샹후) 방면",
+                "icon": "station"
+              },
+              {
+                "title": "龙翔桥(룽샹차오)",
+                "subtitle": "서호 동쪽 湖滨(후빈)까지 도보",
+                "icon": "station"
+              }
+            ]
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_east_railway_station"
+            ]
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "transit",
+            "routeLabel": "항저우역",
+            "title": "杭州(항저우역)",
+            "text": "杭州(항저우역)",
+            "url": "",
+            "items": [],
+            "stops": [
+              {
+                "title": "城站(청잔)",
+                "subtitle": "1호선 · 萧山国际机场(샤오산국제공항) 방면",
+                "icon": "station"
+              },
+              {
+                "title": "龙翔桥(룽샹차오)",
+                "subtitle": "서호 동쪽 湖滨(후빈)까지 도보",
+                "icon": "station"
+              }
+            ]
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_railway_station"
+            ]
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "transit",
+            "routeLabel": "서역",
+            "title": "杭州西(항저우서역)",
+            "text": "杭州西(항저우서역)",
+            "url": "",
+            "items": [],
+            "stops": [
+              {
+                "title": "火车西站(훠처시잔)",
+                "subtitle": "19호선 · 永盛路(융성루) 방면",
+                "icon": "station"
+              },
+              {
+                "title": "西湖文化广场(시후문화광장)",
+                "subtitle": "1호선 · 湘湖(샹후) 방면",
+                "icon": "station"
+              },
+              {
+                "title": "龙翔桥(룽샹차오)",
+                "subtitle": "서호 동쪽 湖滨(후빈)까지 도보",
+                "icon": "station"
+              }
+            ]
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_west_railway_station"
+            ]
+          },
+          {
+            "type": "text",
+            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "세 경로 모두 龙翔桥(룽샹차오)에서 내려 서호 후빈공원까지 걸어요. 당일 출구와 보행 경로를 확인해요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "placeCards",
+            "text": "",
+            "url": "",
+            "items": [],
+            "cityId": "hangzhou",
+            "placeIds": [
+              "hangzhou_hubin"
+            ],
+            "layout": "compact"
+          },
+          {
+            "type": "section",
+            "layout": "collapsible",
+            "text": "예약·탑승 전 확인 4가지",
+            "url": "",
+            "items": [],
+            "icon": "ticket"
+          },
+          {
+            "type": "steps",
+            "text": "출발역과 도착역 이름을 먼저 확인해요.",
+            "url": "",
+            "items": [],
+            "title": "트립닷컴으로 준비하는 항저우 기차 여행",
+            "steps": [
+              {
+                "title": "날짜와 역 검색",
+                "description": "트립닷컴에서 여행 날짜와 출발역을 고르세요. 쑤저우에서 오면 쑤저우역 출발을, 上海虹桥(상하이 홍차오역) 출발이면 杭州东(항저우동역) 도착을 먼저 비교해요."
+              },
+              {
+                "title": "열차와 조건 비교",
+                "description": "출발·도착 시간, 좌석, 운임과 수수료, 변경·취소 조건을 확인해요. 돌아갈 열차도 함께 살펴봐요."
+              },
+              {
+                "title": "여권 정보와 발권 확인",
+                "description": "여권 원본의 영문 이름과 번호를 정확히 입력해요. 결제 뒤에는 예약 신청만 된 것인지 실제 발권 완료인지 주문에서 확인해요."
+              },
+              {
+                "title": "역에서 여유 있게 이동",
+                "description": "예약에 쓴 여권 원본을 지참해요. 자동 확인이 되지 않으면 직원에게 안내받고, 발권·신원 확인 오류는 트립닷컴 고객지원에 문의해요."
+              }
+            ],
+            "layout": "checklist"
+          },
+          {
+            "type": "section",
+            "layout": "collapsible",
+            "text": "매진이거나 역을 바꿀 때",
+            "url": "",
+            "items": [],
+            "icon": "info"
+          },
+          {
+            "type": "callout",
+            "text": "매진이면 다른 열차나 날짜를 비교해요. 역을 바꿀 때는 시내 이동과 귀환 여유도 다시 계산해요. 시간·요금은 방문·예약 전 다시 확인.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "text",
+            "text": "홍차오역에서 올 때는 항저우동역과 항저우서역을 비교해요. 여행 날짜는 트립닷컴에서 고르고 출발역·도착역을 다시 확인하세요.",
+            "url": "",
+            "items": []
+          },
+          {
+            "type": "section",
+            "layout": "collapsible",
+            "text": "쑤저우에서 출발한다면",
             "url": "",
             "items": [],
             "icon": "train"
@@ -54,140 +290,6 @@
             "type": "link",
             "text": "쑤저우역 → 항저우동역 기차표 보기",
             "url": "https://kr.trip.com/trains/china/list?departureStationName=%EC%91%A4%EC%A0%80%EC%9A%B0&arrivalStationName=%ED%95%AD%EC%A0%80%EC%9A%B0%EB%8F%99&departureCountryCode=CN&arrivalCountryCode=CN&fromSource=homePage&curr=KRW&departureStationCode=CN001SZH&arrivalStationCode=CN001HGH&highSpeedOnly=1&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21177067",
-            "items": []
-          },
-          {
-            "type": "text",
-            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
-            "url": "",
-            "items": []
-          },
-          {
-            "type": "steps",
-            "text": "",
-            "url": "",
-            "items": [],
-            "title": "예약 전에 차례로 확인해요",
-            "steps": [
-              {
-                "title": "날짜와 역 검색",
-                "description": "트립닷컴에서 여행 날짜와 출발역을 고르세요. 쑤저우에서 오면 쑤저우역 출발을, 上海虹桥(상하이 홍차오역) 출발이면 杭州东(항저우동역) 도착을 먼저 비교해요."
-              },
-              {
-                "title": "열차와 조건 비교",
-                "description": "출발·도착 시간, 좌석, 운임과 수수료, 변경·취소 조건을 확인해요. 돌아갈 열차도 함께 살펴봐요."
-              },
-              {
-                "title": "여권 정보와 발권 확인",
-                "description": "여권 원본의 영문 이름과 번호를 정확히 입력해요. 결제 뒤에는 예약 신청만 된 것인지 실제 발권 완료인지 주문에서 확인해요."
-              },
-              {
-                "title": "역에서 여유 있게 이동",
-                "description": "예약에 쓴 여권 원본을 지참해요. 자동 확인이 되지 않으면 직원에게 안내받고, 발권·신원 확인 오류는 트립닷컴 고객지원에 문의해요."
-              }
-            ]
-          },
-          {
-            "type": "section",
-            "text": "도착역에서 서호 동쪽 湖滨(후빈)까지",
-            "url": "",
-            "items": [],
-            "icon": "station"
-          },
-          {
-            "type": "list",
-            "text": "쑤저우 항저우 가는 기차 · 항저우동역 · 항저우역 · 항저우서역",
-            "url": "",
-            "items": [
-              "杭州东(항저우동역)에 내리면 火车东站(훠처둥잔)에서 1호선 湘湖(샹후) 방면을 타요.",
-              "杭州(항저우역)에 내리면 城站(청잔)에서 1호선 萧山国际机场(샤오산국제공항) 방면을 타요.",
-              "杭州西(항저우서역)에 내리면 火车西站(훠처시잔)에서 19호선을 타고 西湖文化广场(시후문화광장)에서 1호선 샹후 방면으로 갈아타요."
-            ]
-          },
-          {
-            "type": "text",
-            "text": "세 경로 모두 龙翔桥(룽샹차오)에서 내려 서호 후빈공원까지 걸어요.",
-            "url": "",
-            "items": []
-          },
-          {
-            "type": "placeCards",
-            "text": "",
-            "url": "",
-            "items": [],
-            "cityId": "hangzhou",
-            "placeIds": [
-              "hangzhou_east_railway_station",
-              "hangzhou_railway_station",
-              "hangzhou_west_railway_station"
-            ]
-          },
-          {
-            "type": "text",
-            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
-            "url": "",
-            "items": []
-          },
-          {
-            "type": "transit",
-            "text": "항저우동역에서 서호 동쪽으로",
-            "title": "항저우동역에서 지하철 1호선 타기",
-            "url": "",
-            "items": [],
-            "stops": [
-              {
-                "title": "훠처둥잔",
-                "subtitle": "火车东站(훠처둥잔)",
-                "icon": "station"
-              },
-              {
-                "title": "룽샹차오",
-                "subtitle": "龙翔桥(룽샹차오)",
-                "icon": "station"
-              }
-            ],
-            "notes": [
-              "지하철 1호선으로 이동한 뒤 서호 후빈공원까지 걸어요. 당일 출구와 보행 경로를 확인해요."
-            ]
-          },
-          {
-            "type": "placeCards",
-            "text": "",
-            "url": "",
-            "items": [],
-            "cityId": "hangzhou",
-            "placeIds": [
-              "hangzhou_hubin"
-            ]
-          },
-          {
-            "type": "callout",
-            "text": "매진이면 다른 열차나 날짜를 비교해요. 역을 바꿀 때는 시내 이동과 귀환 여유도 다시 계산해요. 시간·요금은 방문·예약 전 다시 확인.",
-            "url": "",
-            "items": []
-          },
-          {
-            "type": "text",
-            "text": "홍차오역에서 올 때는 아래 두 도착역을 비교해요. 여행 날짜는 트립닷컴에서 고르고 출발역·도착역을 다시 확인하세요.",
-            "url": "",
-            "items": []
-          },
-          {
-            "type": "link",
-            "text": "홍차오역 → 항저우동역 열차 찾기",
-            "url": "https://kr.trip.com/trains/tt-common/ttlist?departurecitycode=CN001AOH&arrivalcitycode=CN001HGH&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
-            "items": []
-          },
-          {
-            "type": "text",
-            "text": "제휴 링크예요. 예약하면 하오픽이 수수료를 받을 수 있어요.",
-            "url": "",
-            "items": []
-          },
-          {
-            "type": "link",
-            "text": "홍차오역 → 항저우서역 열차 찾기",
-            "url": "https://kr.trip.com/trains/tt-common/ttlist?departurecitycode=CN001AOH&arrivalcitycode=CN001HVU&curr=KRW&Allianceid=8036015&SID=304049929&trip_sub1=&trip_sub3=D21057283",
             "items": []
           },
           {
